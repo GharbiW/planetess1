@@ -1,0 +1,39 @@
+[
+  {
+    "id": "hall-legends",
+    "title": "Hall des Légendes",
+    "description": "Découvrez les plus grands joueurs et entraîneurs qui ont marqué l'histoire du club",
+    "coverImage": "/placeholder.jpg",
+    "theme": "legends",
+    "order": 1,
+    "icon": "trophy"
+  },
+  {
+    "id": "tactics-evolution",
+    "title": "Tactiques & Évolutions",
+    "description": "L'évolution des systèmes de jeu et des stratégies qui ont façonné notre style",
+    "coverImage": "/placeholder.jpg",
+    "theme": "tactics",
+    "order": 2,
+    "icon": "strategy"
+  },
+  {
+    "id": "iconic-objects",
+    "title": "Objets Iconiques",
+    "description": "Les maillots, trophées et objets qui ont fait l'histoire",
+    "coverImage": "/placeholder.jpg",
+    "theme": "artifacts",
+    "order": 3,
+    "icon": "artifact"
+  },
+  {
+    "id": "supporter-culture",
+    "title": "Culture Supporters",
+    "description": "Les chants, les tifos et la passion des supporters à travers les décennies",
+    "coverImage": "/placeholder.jpg",
+    "theme": "culture",
+    "order": 4,
+    "icon": "people"
+  }
+]
+

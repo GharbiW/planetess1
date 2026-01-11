@@ -1,0 +1,216 @@
+[
+  {
+    "id": "match-1979-final",
+    "title": "La Finale Continentale 1979",
+    "date": "1979-05-24",
+    "opponent": "FC Europa",
+    "score": "2-1",
+    "venue": "Stade des Lumières",
+    "attendance": 44500,
+    "significance": "Première victoire continentale de l'histoire du club",
+    "keyMoments": [
+      {
+        "minute": 23,
+        "type": "goal",
+        "player": "André Lambert",
+        "description": "Ouverture du score sur une frappe enroulée"
+      },
+      {
+        "minute": 67,
+        "type": "goal",
+        "player": "Adversaire",
+        "description": "Égalisation sur corner"
+      },
+      {
+        "minute": 85,
+        "type": "goal",
+        "player": "André Lambert",
+        "description": "But de la victoire sur passe de Marceau"
+      }
+    ],
+    "lineup": ["Noir", "Marceau", "Dubois", "Lambert"],
+    "context": "Après une saison parfaite, l'OB affronte le grand favori européen dans une finale historique.",
+    "legacy": "Ce match a propulsé le club sur la scène internationale"
+  },
+  {
+    "id": "match-1992-dramatic",
+    "title": "La Finale Dramatique 1992",
+    "date": "1992-06-15",
+    "opponent": "Athletic Sud",
+    "score": "1-0 (a.p.)",
+    "venue": "Stade National",
+    "attendance": 60000,
+    "significance": "Victoire en coupe nationale après 15 ans de disette",
+    "keyMoments": [
+      {
+        "minute": 35,
+        "type": "save",
+        "player": "Thomas Noir",
+        "description": "Arrêt décisif sur penalty"
+      },
+      {
+        "minute": 90,
+        "type": "save",
+        "player": "Thomas Noir",
+        "description": "Double parade miraculeuse"
+      },
+      {
+        "minute": 117,
+        "type": "goal",
+        "player": "Marc Fontaine",
+        "description": "But libérateur en prolongation"
+      }
+    ],
+    "lineup": ["Noir", "Rousseau", "Martin", "Fontaine"],
+    "context": "Après 15 ans sans trophée, le club joue sa crédibilité face à son rival historique.",
+    "legacy": "Match devenu légendaire, appelé 'La Nuit des Miracles'"
+  },
+  {
+    "id": "match-2005-continental",
+    "title": "L'Épopée Continentale 2005",
+    "date": "2005-05-18",
+    "opponent": "Real Iberia",
+    "score": "3-2",
+    "venue": "Arena Internationale",
+    "attendance": 75000,
+    "significance": "Plus grand triomphe de l'ère moderne",
+    "keyMoments": [
+      {
+        "minute": 12,
+        "type": "goal",
+        "player": "Paulo Santos",
+        "description": "Ouverture rapide du score"
+      },
+      {
+        "minute": 34,
+        "type": "goal",
+        "player": "Adversaire",
+        "description": "Égalisation"
+      },
+      {
+        "minute": 45,
+        "type": "goal",
+        "player": "Adversaire",
+        "description": "L'adversaire prend l'avantage"
+      },
+      {
+        "minute": 78,
+        "type": "goal",
+        "player": "Karim Aziz",
+        "description": "Égalisation héroïque"
+      },
+      {
+        "minute": 89,
+        "type": "goal",
+        "player": "Paulo Santos",
+        "description": "But victorieux sur coup franc"
+      }
+    ],
+    "lineup": ["Leroux", "Benoit", "Santos", "Aziz"],
+    "context": "Face au favori, l'OB réalise le match parfait de l'entraîneur Renard.",
+    "legacy": "Match référence du 'Tiki-Taka Bleu'"
+  },
+  {
+    "id": "match-2010-comeback",
+    "title": "La Remontada Légendaire",
+    "date": "2010-03-14",
+    "opponent": "Sporting Verde",
+    "score": "4-3",
+    "venue": "Stade des Lumières",
+    "attendance": 45000,
+    "significance": "Plus grande remontada de l'histoire du club",
+    "keyMoments": [
+      {
+        "minute": 15,
+        "type": "goal",
+        "player": "Adversaire",
+        "description": "0-1"
+      },
+      {
+        "minute": 28,
+        "type": "goal",
+        "player": "Adversaire",
+        "description": "0-2"
+      },
+      {
+        "minute": 44,
+        "type": "goal",
+        "player": "Adversaire",
+        "description": "0-3 à la mi-temps"
+      },
+      {
+        "minute": 55,
+        "type": "goal",
+        "player": "Diego Silva",
+        "description": "Début de la remontée: 1-3"
+      },
+      {
+        "minute": 68,
+        "type": "goal",
+        "player": "Lucas Martin",
+        "description": "2-3, l'espoir renaît"
+      },
+      {
+        "minute": 82,
+        "type": "goal",
+        "player": "Diego Silva",
+        "description": "3-3, égalisation du stade"
+      },
+      {
+        "minute": 90,
+        "type": "goal",
+        "player": "Paulo Santos",
+        "description": "4-3, victoire improbable"
+      }
+    ],
+    "lineup": ["Moreau", "Silva", "Santos", "Martin"],
+    "context": "Menés 0-3 à la mi-temps, les joueurs accomplissent l'impossible.",
+    "legacy": "Symbole de l'esprit OB: ne jamais abandonner"
+  },
+  {
+    "id": "match-2015-derby",
+    "title": "Le Derby du Siècle",
+    "date": "2015-11-28",
+    "opponent": "Rivaux FC",
+    "score": "5-0",
+    "venue": "Stade des Lumières",
+    "attendance": 45000,
+    "significance": "Plus large victoire en derby de l'histoire",
+    "keyMoments": [
+      {
+        "minute": 8,
+        "type": "goal",
+        "player": "Marco Rossi",
+        "description": "Ouverture précoce"
+      },
+      {
+        "minute": 23,
+        "type": "goal",
+        "player": "Ahmed Khalil",
+        "description": "2-0, le stade explose"
+      },
+      {
+        "minute": 56,
+        "type": "goal",
+        "player": "Marco Rossi",
+        "description": "3-0, doublé"
+      },
+      {
+        "minute": 74,
+        "type": "goal",
+        "player": "Julien Blanc",
+        "description": "4-0, festival"
+      },
+      {
+        "minute": 88,
+        "type": "goal",
+        "player": "Ahmed Khalil",
+        "description": "5-0, humiliation totale"
+      }
+    ],
+    "lineup": ["Dubois", "Rossi", "Khalil", "Blanc"],
+    "context": "Le derby le plus attendu de la décennie tourne à la démonstration.",
+    "legacy": "Match montré en boucle dans les bars de supporters"
+  }
+]
+

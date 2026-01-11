@@ -1,0 +1,34 @@
+[
+  {
+    "id": "summer-2025",
+    "name": "Mercato d'Été 2025",
+    "season": "2025-2026",
+    "startAt": "2025-06-10T00:00:00Z",
+    "endAt": "2025-09-01T23:59:59Z",
+    "status": "live",
+    "description": "La période de transferts estivale 2025. Votez pour le joueur que vous souhaitez voir porter les couleurs de l'Olympique Bleu!",
+    "rulesText": "Vous pouvez voter pour UN seul joueur par fenêtre de mercato. Votre vote peut être modifié à tout moment avant la fin du mercato. Les votes sont comptabilisés en temps réel et contribuent à créer le classement de la communauté."
+  },
+  {
+    "id": "winter-2026",
+    "name": "Mercato d'Hiver 2026",
+    "season": "2025-2026",
+    "startAt": "2026-01-01T00:00:00Z",
+    "endAt": "2026-01-31T23:59:59Z",
+    "status": "upcoming",
+    "description": "La fenêtre hivernale pour renforcer l'effectif en milieu de saison.",
+    "rulesText": "Vous pouvez voter pour UN seul joueur par fenêtre de mercato. Votre vote peut être modifié à tout moment avant la fin du mercato. Les votes sont comptabilisés en temps réel et contribuent à créer le classement de la communauté."
+  },
+  {
+    "id": "summer-2024",
+    "name": "Mercato d'Été 2024",
+    "season": "2024-2025",
+    "startAt": "2024-06-10T00:00:00Z",
+    "endAt": "2024-09-01T23:59:59Z",
+    "status": "closed",
+    "description": "Mercato estival 2024 - Fenêtre fermée",
+    "rulesText": "Fenêtre de mercato fermée. Consultez les résultats pour voir le classement final des votes de la communauté."
+  }
+]
+
+

@@ -1,0 +1,579 @@
+[
+  {
+    "id": "legend-1",
+    "roomId": "hall-legends",
+    "title": "Jean Marceau - Le Capitaine Éternel",
+    "year": 1965,
+    "type": "player",
+    "shortDesc": "Capitaine légendaire, 15 saisons au club",
+    "longDesc": "Jean Marceau a porté le brassard pendant 10 ans, menant l'équipe à 4 titres nationaux. Son leadership et sa vision du jeu ont inspiré toute une génération.",
+    "media": {
+      "image": "/placeholder-user.jpg",
+      "audio": null
+    },
+    "tags": ["légende", "capitaine", "1960s", "leadership"],
+    "trivia": [
+      "Record de matchs joués: 523",
+      "Premier joueur à atteindre 100 buts en défense",
+      "Statue érigée devant le stade en 1985"
+    ],
+    "sources": [
+      "Archive interne – Hall des Légendes",
+      "Collection musée OB 1965",
+      "Biographie officielle du club"
+    ]
+  },
+  {
+    "id": "legend-2",
+    "roomId": "hall-legends",
+    "title": "Marie Dubois - La Pionnière",
+    "year": 1995,
+    "type": "player",
+    "shortDesc": "Première capitaine de l'équipe féminine",
+    "longDesc": "Marie Dubois a été la première femme à diriger l'équipe féminine vers un titre national en 2002. Son impact transcende le sport.",
+    "media": {
+      "image": "/placeholder-user.jpg",
+      "audio": null
+    },
+    "tags": ["légende", "football féminin", "1990s", "pionnière"],
+    "trivia": [
+      "3 titres de meilleure joueuse",
+      "Fondatrice de l'académie jeunes filles",
+      "Ambassadrice du club depuis 2010"
+    ],
+    "sources": [
+      "Archive interne – Hall des Légendes",
+      "Collection musée OB 1995",
+      "Dossier presse équipe féminine"
+    ]
+  },
+  {
+    "id": "legend-3",
+    "roomId": "hall-legends",
+    "title": "André Lambert - Le Sorcier",
+    "year": 1978,
+    "type": "player",
+    "shortDesc": "Meilleur buteur de l'histoire du club",
+    "longDesc": "256 buts en 320 matchs. André Lambert était un attaquant hors du commun, capable de marquer de n'importe où sur le terrain.",
+    "media": {
+      "image": "/striker-portrait.jpg",
+      "audio": null
+    },
+    "tags": ["légende", "buteur", "1970s", "record"],
+    "trivia": [
+      "5 saisons consécutives meilleur buteur",
+      "Hat-trick en finale de coupe 1979",
+      "Surnom donné par les supporters: Le Sorcier"
+    ],
+    "sources": [
+      "Archive interne – Hall des Légendes",
+      "Collection musée OB 1978",
+      "Statistiques historiques du club"
+    ]
+  },
+  {
+    "id": "legend-4",
+    "roomId": "hall-legends",
+    "title": "Coach Michel Renard",
+    "year": 2005,
+    "type": "coach",
+    "shortDesc": "L'architecte de l'âge d'or moderne",
+    "longDesc": "Michel Renard a transformé le club entre 2001 et 2010, remportant 3 titres et façonnant un style de jeu reconnu internationalement.",
+    "media": {
+      "image": "/football-coach-elderly.jpg",
+      "audio": null
+    },
+    "tags": ["entraîneur", "tactique", "2000s", "succès"],
+    "trivia": [
+      "Inventeur du système 3-4-3 adaptatif",
+      "Plus long règne d'un entraîneur au club",
+      "Mentor de nombreux entraîneurs actuels"
+    ],
+    "sources": [
+      "Archive interne – Hall des Légendes",
+      "Collection musée OB 2005",
+      "Archives presse – Époque Renard"
+    ]
+  },
+  {
+    "id": "legend-5",
+    "roomId": "hall-legends",
+    "title": "Le Gardien Thomas Noir",
+    "year": 1988,
+    "type": "player",
+    "shortDesc": "Le mur infranchissable",
+    "longDesc": "Thomas Noir détient le record de clean sheets sur une saison (24) et a sauvé le club lors de la finale dramatique de 1992.",
+    "media": {
+      "image": "/goalkeeper-portrait.jpg",
+      "audio": null
+    },
+    "tags": ["légende", "gardien", "1980s", "record"],
+    "trivia": [
+      "189 clean sheets en carrière",
+      "Penalty sauvé en finale 1992",
+      "Première ligne de gants portant son nom"
+    ],
+    "sources": [
+      "Archive interne – Hall des Légendes",
+      "Collection musée OB 1988",
+      "Documentaire finales 1992"
+    ]
+  },
+  {
+    "id": "legend-6",
+    "roomId": "hall-legends",
+    "title": "Le Milieu Paulo Santos",
+    "year": 2010,
+    "type": "player",
+    "shortDesc": "Le maestro du milieu",
+    "longDesc": "Arrivé en 2008, Paulo Santos a révolutionné le jeu de possession du club avec sa technique exceptionnelle et sa vision panoramique.",
+    "media": {
+      "image": "/midfielder-portrait.jpg",
+      "audio": null
+    },
+    "tags": ["légende", "milieu", "2010s", "technique"],
+    "trivia": [
+      "Record de passes décisives: 87",
+      "3 titres de joueur de l'année",
+      "Buts de 40 mètres devenu iconique"
+    ],
+    "sources": [
+      "Archive interne – Hall des Légendes",
+      "Collection musée OB 2010",
+      "Analyse technique équipe 2008-2015"
+    ]
+  },
+  {
+    "id": "tactic-1",
+    "roomId": "tactics-evolution",
+    "title": "Le 2-3-5 des Origines",
+    "year": 1925,
+    "type": "formation",
+    "shortDesc": "Le système offensif des pionniers",
+    "longDesc": "Dans les années 1920-1930, l'Olympique Bleu pratiquait un football ultra-offensif avec 5 attaquants. Cette approche audacieuse a posé les bases de l'identité offensive du club.",
+    "media": {
+      "image": "/placeholder.svg",
+      "audio": null
+    },
+    "tags": ["tactique", "formation", "1920s", "histoire"],
+    "trivia": [
+      "Moyenne de 3,2 buts par match en 1928",
+      "Première équipe à utiliser ce système en championnat",
+      "Influence des tactiques écossaises"
+    ],
+    "sources": [
+      "Collection tactique musée OB",
+      "Archive interne – Tactiques & Évolutions",
+      "Livre d'histoire du club 1925-1930"
+    ]
+  },
+  {
+    "id": "tactic-2",
+    "roomId": "tactics-evolution",
+    "title": "La Révolution 4-4-2",
+    "year": 1975,
+    "type": "formation",
+    "shortDesc": "L'équilibre parfait",
+    "longDesc": "Dans les années 70, le club a adopté le 4-4-2, offrant un équilibre entre défense et attaque qui a permis de dominer le championnat.",
+    "media": {
+      "image": "/placeholder.svg",
+      "audio": null
+    },
+    "tags": ["tactique", "formation", "1970s", "évolution"],
+    "trivia": [
+      "3 titres consécutifs avec ce système",
+      "Adaptation du modèle anglais",
+      "Formation encore utilisée par l'académie"
+    ],
+    "sources": [
+      "Collection tactique musée OB",
+      "Archive interne – Tactiques & Évolutions",
+      "Manuel académie 1975"
+    ]
+  },
+  {
+    "id": "tactic-3",
+    "roomId": "tactics-evolution",
+    "title": "Le Tiki-Taka Bleu",
+    "year": 2005,
+    "type": "style",
+    "shortDesc": "La possession comme arme",
+    "longDesc": "Sous l'ère Renard, le club a développé un jeu de possession ultra-technique, inspiré des meilleures équipes européennes mais avec une touche unique.",
+    "media": {
+      "image": "/placeholder.svg",
+      "audio": null
+    },
+    "tags": ["tactique", "style", "2000s", "possession"],
+    "trivia": [
+      "Record de possession: 78% sur une saison",
+      "Plus de 700 passes par match",
+      "Style copié par plusieurs clubs"
+    ],
+    "sources": [
+      "Collection tactique musée OB",
+      "Archive interne – Tactiques & Évolutions",
+      "Analyse vidéo saison 2005-2006"
+    ]
+  },
+  {
+    "id": "tactic-4",
+    "roomId": "tactics-evolution",
+    "title": "Le Pressing Ultra-Haut",
+    "year": 2018,
+    "type": "style",
+    "shortDesc": "L'intensité moderne",
+    "longDesc": "La nouvelle génération a introduit un pressing agressif dès la perte de balle, combinant intensité physique et intelligence tactique.",
+    "media": {
+      "image": "/placeholder.svg",
+      "audio": null
+    },
+    "tags": ["tactique", "style", "2010s", "moderne"],
+    "trivia": [
+      "Récupération moyenne à 35m du but adverse",
+      "Record de sprints: 1400 par match",
+      "Système GPS pour optimiser les efforts"
+    ],
+    "sources": [
+      "Collection tactique musée OB",
+      "Archive interne – Tactiques & Évolutions",
+      "Données GPS équipe 2018-2019"
+    ]
+  },
+  {
+    "id": "tactic-5",
+    "roomId": "tactics-evolution",
+    "title": "Les Corners Chorégraphiés",
+    "year": 2012,
+    "type": "set-piece",
+    "shortDesc": "L'art des coups de pied arrêtés",
+    "longDesc": "Le club est devenu réputé pour ses routines de corners ultra-travaillées, véritables chorégraphies qui ont produit 38 buts sur la saison 2012-2013.",
+    "media": {
+      "image": "/placeholder.svg",
+      "audio": null
+    },
+    "tags": ["tactique", "coups francs", "2010s", "innovation"],
+    "trivia": [
+      "38 buts sur corners en une saison",
+      "12 routines différentes répertoriées",
+      "Analysées par des universités sportives"
+    ],
+    "sources": [
+      "Collection tactique musée OB",
+      "Archive interne – Tactiques & Évolutions",
+      "Étude universitaire 2013"
+    ]
+  },
+  {
+    "id": "tactic-6",
+    "roomId": "tactics-evolution",
+    "title": "Le 3-4-3 Hybride",
+    "year": 2020,
+    "type": "formation",
+    "shortDesc": "La flexibilité tactique moderne",
+    "longDesc": "Le système actuel permet de passer du 3-4-3 au 5-2-3 défensif ou au 3-2-5 offensif selon les phases de jeu, offrant une flexibilité inédite.",
+    "media": {
+      "image": "/placeholder.svg",
+      "audio": null
+    },
+    "tags": ["tactique", "formation", "2020s", "flexibilité"],
+    "trivia": [
+      "3 formations en une selon la phase",
+      "Utilisation de l'analyse vidéo en temps réel",
+      "Formation enseignée dans les cursus d'entraîneurs"
+    ],
+    "sources": [
+      "Collection tactique musée OB",
+      "Archive interne – Tactiques & Évolutions",
+      "Cursus formation entraîneurs 2020"
+    ]
+  },
+  {
+    "id": "object-1",
+    "roomId": "iconic-objects",
+    "title": "Maillot de la Finale 1979",
+    "year": 1979,
+    "type": "jersey",
+    "shortDesc": "Le maillot de la première victoire continentale",
+    "longDesc": "Ce maillot bleu ciel, porté lors de la finale de coupe continentale 1979, symbolise l'entrée du club dans une nouvelle dimension. Victoire 2-1 avec le but décisif d'André Lambert.",
+    "media": {
+      "image": "/placeholder.jpg",
+      "audio": null
+    },
+    "tags": ["maillot", "finale", "1970s", "victoire"],
+    "trivia": [
+      "Vendu aux enchères pour 45000€ en 2015",
+      "Réédité en édition limitée en 2019",
+      "Porté par Lambert lors de son hat-trick"
+    ],
+    "sources": [
+      "Collection musée OB 1979",
+      "Archive interne – Objets Iconiques",
+      "Catalogue vente aux enchères 2015"
+    ]
+  },
+  {
+    "id": "object-2",
+    "roomId": "iconic-objects",
+    "title": "Le Trophée Continental 2005",
+    "year": 2005,
+    "type": "trophy",
+    "shortDesc": "Le graal de l'ère moderne",
+    "longDesc": "La victoire en compétition continentale 2005 reste le sommet de l'histoire moderne du club. Ce trophée argenté trône dans le hall du stade.",
+    "media": {
+      "image": "/placeholder.jpg",
+      "audio": null
+    },
+    "tags": ["trophée", "victoire", "2000s", "gloire"],
+    "trivia": [
+      "Pesant 8kg d'argent massif",
+      "Gravé avec les noms des 23 joueurs",
+      "Tournée dans toute la ville pendant 3 jours"
+    ],
+    "sources": [
+      "Collection musée OB 2005",
+      "Archive interne – Objets Iconiques",
+      "Photos archives tournée trophée"
+    ]
+  },
+  {
+    "id": "object-3",
+    "roomId": "iconic-objects",
+    "title": "Les Crampons Dorés de Marceau",
+    "year": 1970,
+    "type": "equipment",
+    "shortDesc": "Symbole du capitaine légendaire",
+    "longDesc": "Jean Marceau a reçu ces crampons dorés après son 500e match. Ils représentent la fidélité et l'excellence sur la durée.",
+    "media": {
+      "image": "/placeholder.jpg",
+      "audio": null
+    },
+    "tags": ["équipement", "légende", "1970s", "symbole"],
+    "trivia": [
+      "Plaqués or 24 carats",
+      "Offerts par les supporters",
+      "Exposés au musée depuis 1985"
+    ],
+    "sources": [
+      "Collection musée OB 1970",
+      "Archive interne – Objets Iconiques",
+      "Livre d'or supporters 1970"
+    ]
+  },
+  {
+    "id": "object-4",
+    "roomId": "iconic-objects",
+    "title": "Le Ballon du Match Mythique",
+    "year": 1992,
+    "type": "ball",
+    "shortDesc": "La finale dramatique",
+    "longDesc": "Ce ballon a été utilisé lors de la finale de coupe 1992, remportée 1-0 après prolongation. Il porte encore les signatures des joueurs.",
+    "media": {
+      "image": "/placeholder.jpg",
+      "audio": null
+    },
+    "tags": ["ballon", "finale", "1990s", "dramatique"],
+    "trivia": [
+      "But marqué à la 117e minute",
+      "Gardé par le buteur pendant 20 ans",
+      "Don au musée en 2012"
+    ],
+    "sources": [
+      "Collection musée OB 1992",
+      "Archive interne – Objets Iconiques",
+      "Témoignage joueur donateur 2012"
+    ]
+  },
+  {
+    "id": "object-5",
+    "roomId": "iconic-objects",
+    "title": "Le Brassard du Centenaire",
+    "year": 2025,
+    "type": "armband",
+    "shortDesc": "100 ans de passion",
+    "longDesc": "Ce brassard spécial, porté par tous les capitaines durant la saison du centenaire, symbolise un siècle d'histoire et de passion.",
+    "media": {
+      "image": "/placeholder.jpg",
+      "audio": null
+    },
+    "tags": ["brassard", "centenaire", "2020s", "célébration"],
+    "trivia": [
+      "Design co-créé avec les supporters",
+      "Brodé avec du fil d'or et d'argent",
+      "Édition limitée de 1925 répliques"
+    ],
+    "sources": [
+      "Collection musée OB 2025",
+      "Archive interne – Objets Iconiques",
+      "Documentation projet centenaire"
+    ]
+  },
+  {
+    "id": "object-6",
+    "roomId": "iconic-objects",
+    "title": "La Première Écharpe Officielle",
+    "year": 1930,
+    "type": "scarf",
+    "shortDesc": "L'origine de la tradition",
+    "longDesc": "Cette écharpe bleue et blanche est la toute première commercialisée par le club en 1930. Elle a lancé une tradition qui perdure.",
+    "media": {
+      "image": "/placeholder.jpg",
+      "audio": null
+    },
+    "tags": ["écharpe", "tradition", "1930s", "supporters"],
+    "trivia": [
+      "Tissée à la main",
+      "Seulement 500 exemplaires produits",
+      "Retrouvée dans un grenier en 2005"
+    ],
+    "sources": [
+      "Collection musée OB 1930",
+      "Archive interne – Objets Iconiques",
+      "Découverte collection privée 2005"
+    ]
+  },
+  {
+    "id": "culture-1",
+    "roomId": "supporter-culture",
+    "title": "Allez les Bleus! - L'Hymne",
+    "year": 1955,
+    "type": "chant",
+    "shortDesc": "Le chant qui unit tous les supporters",
+    "longDesc": "Créé en 1955 par un groupe de supporters, ce chant est devenu l'hymne officieux du club. Il résonne dans le stade avant chaque match important.",
+    "media": {
+      "image": "/placeholder.jpg",
+      "audio": null
+    },
+    "tags": ["chant", "hymne", "1950s", "tradition"],
+    "trivia": [
+      "Enregistré en single en 1979",
+      "Chanté par plus de 40000 personnes simultanément",
+      "Repris par des orchestres symphoniques"
+    ],
+    "sources": [
+      "Archive supporters – Culture Fan",
+      "Collection musée OB 1955",
+      "Enregistrement studio 1979"
+    ]
+  },
+  {
+    "id": "culture-2",
+    "roomId": "supporter-culture",
+    "title": "Le Tifo Géant de 2015",
+    "year": 2015,
+    "type": "tifo",
+    "shortDesc": "Le plus grand tifo de l'histoire du club",
+    "longDesc": "En 2015, les ultras ont créé un tifo géant couvrant toute la tribune, représentant le blason du club en mosaïque. 15000 cartons utilisés.",
+    "media": {
+      "image": "/placeholder.jpg",
+      "audio": null
+    },
+    "tags": ["tifo", "supporters", "2010s", "spectacle"],
+    "trivia": [
+      "3 mois de préparation",
+      "Surface de 2500m²",
+      "Photos vues dans le monde entier"
+    ],
+    "sources": [
+      "Archive supporters – Culture Fan",
+      "Collection musée OB 2015",
+      "Photos archives ultras 2015"
+    ]
+  },
+  {
+    "id": "culture-3",
+    "roomId": "supporter-culture",
+    "title": "La Marche des Supporters",
+    "year": 1985,
+    "type": "tradition",
+    "shortDesc": "Le cortège pré-match légendaire",
+    "longDesc": "Depuis 1985, les supporters marchent ensemble du centre-ville jusqu'au stade avant les grands matchs, dans une ambiance festive et passionnée.",
+    "media": {
+      "image": "/placeholder.jpg",
+      "audio": null
+    },
+    "tags": ["tradition", "marche", "1980s", "passion"],
+    "trivia": [
+      "Record: 25000 marcheurs en 2005",
+      "Parcours de 3km",
+      "Tradition copiée par d'autres clubs"
+    ],
+    "sources": [
+      "Archive supporters – Culture Fan",
+      "Collection musée OB 1985",
+      "Compte-rendu marche 2005"
+    ]
+  },
+  {
+    "id": "culture-4",
+    "roomId": "supporter-culture",
+    "title": "Le Drapeau des 12e Homme",
+    "year": 2000,
+    "type": "flag",
+    "shortDesc": "Le symbole de l'union supporteurs-équipe",
+    "longDesc": "Ce drapeau géant, inauguré en 2000, flotte au-dessus de la tribune des ultras lors de chaque match à domicile. Il représente le 12e homme.",
+    "media": {
+      "image": "/placeholder.jpg",
+      "audio": null
+    },
+    "tags": ["drapeau", "symbole", "2000s", "ultras"],
+    "trivia": [
+      "Dimensions: 30m x 20m",
+      "Pesant 150kg",
+      "Cousu par des bénévoles"
+    ],
+    "sources": [
+      "Archive supporters – Culture Fan",
+      "Collection musée OB 2000",
+      "Témoignage bénévoles création"
+    ]
+  },
+  {
+    "id": "culture-5",
+    "roomId": "supporter-culture",
+    "title": "La Choreographie Lumineuse",
+    "year": 2018,
+    "type": "choreography",
+    "shortDesc": "L'innovation technologique au service de la passion",
+    "longDesc": "En 2018, les supporters ont synchronisé 40000 smartphones pour créer une chorégraphie lumineuse époustouflante avant la finale.",
+    "media": {
+      "image": "/placeholder.jpg",
+      "audio": null
+    },
+    "tags": ["chorégraphie", "technologie", "2010s", "innovation"],
+    "trivia": [
+      "Application dédiée développée",
+      "Synchronisation via Bluetooth",
+      "Vidéo virale: 10M de vues"
+    ],
+    "sources": [
+      "Archive supporters – Culture Fan",
+      "Collection musée OB 2018",
+      "Documentation technique app"
+    ]
+  },
+  {
+    "id": "culture-6",
+    "roomId": "supporter-culture",
+    "title": "Le Carnaval Bleu",
+    "year": 1960,
+    "type": "event",
+    "shortDesc": "La fête annuelle des supporters",
+    "longDesc": "Chaque année depuis 1960, les supporters organisent un carnaval dans les rues de la ville pour célébrer le début de saison et l'amour du club.",
+    "media": {
+      "image": "/placeholder.jpg",
+      "audio": null
+    },
+    "tags": ["événement", "carnaval", "1960s", "fête"],
+    "trivia": [
+      "Plus grand carnaval sportif du pays",
+      "Chars décorés par les groupes de supporters",
+      "Tradition transmise sur 3 générations"
+    ],
+    "sources": [
+      "Archive supporters – Culture Fan",
+      "Collection musée OB 1960",
+      "Photos archives carnavals annuels"
+    ]
+  }
+]
+

@@ -1,0 +1,96 @@
+[
+  {
+    "id": "quiz-history-1",
+    "type": "quiz",
+    "category": "history",
+    "difficulty": "easy",
+    "question": "En quelle année l'Olympique Bleu a-t-il été fondé?",
+    "options": ["1920", "1925", "1930", "1935"],
+    "correctAnswer": 1,
+    "explanation": "L'Olympique Bleu a été fondé en 1925 par un groupe de passionnés de football.",
+    "points": 10
+  },
+  {
+    "id": "quiz-legends-1",
+    "type": "quiz",
+    "category": "legends",
+    "difficulty": "medium",
+    "question": "Quel joueur détient le record de buts pour le club?",
+    "options": ["Jean Marceau", "André Lambert", "Paulo Santos", "Thomas Noir"],
+    "correctAnswer": 1,
+    "explanation": "André Lambert a marqué 256 buts en 320 matchs, un record absolu.",
+    "points": 15
+  },
+  {
+    "id": "quiz-tactics-1",
+    "type": "quiz",
+    "category": "tactics",
+    "difficulty": "hard",
+    "question": "Quel système tactique Coach Renard a-t-il principalement utilisé?",
+    "options": ["4-4-2", "3-5-2", "Tiki-Taka possession", "Contre-attaque rapide"],
+    "correctAnswer": 2,
+    "explanation": "Le Tiki-Taka Bleu développé par Renard est devenu la signature du club.",
+    "points": 20
+  },
+  {
+    "id": "prediction-1",
+    "type": "prediction",
+    "category": "match",
+    "difficulty": "medium",
+    "scenario": "Match à domicile contre un adversaire direct pour la 2e place",
+    "question": "Quel sera le résultat?",
+    "options": [
+      { "label": "Victoire large (3+)", "probability": 35 },
+      { "label": "Victoire courte (1-2 buts)", "probability": 40 },
+      { "label": "Match nul", "probability": 20 },
+      { "label": "Défaite", "probability": 5 }
+    ],
+    "points": 15
+  },
+  {
+    "id": "formation-puzzle-1",
+    "type": "formation",
+    "category": "tactics",
+    "difficulty": "hard",
+    "challenge": "Recréez la formation légendaire de la finale 2005",
+    "correctFormation": {
+      "system": "4-3-3",
+      "players": ["Leroux", "Benoit", "Durand", "Martin", "Petit", "Santos", "Silva", "Rossi", "Aziz", "Lambert", "Blanc"]
+    },
+    "hints": ["Formation offensive", "Santos au milieu", "Trois attaquants"],
+    "points": 25
+  },
+  {
+    "id": "quiz-culture-1",
+    "type": "quiz",
+    "category": "culture",
+    "difficulty": "easy",
+    "question": "Quel est le chant iconique des supporters?",
+    "options": ["Allez les Bleus!", "Ô OB!", "Bleu pour toujours", "La Passion"],
+    "correctAnswer": 0,
+    "explanation": "Allez les Bleus! est l'hymne officieux chanté depuis 1955.",
+    "points": 10
+  },
+  {
+    "id": "quiz-stadium-1",
+    "type": "quiz",
+    "category": "stadium",
+    "difficulty": "medium",
+    "question": "Quelle est la capacité du Stade des Lumières?",
+    "options": ["35000", "40000", "45000", "50000"],
+    "correctAnswer": 2,
+    "explanation": "Le Stade des Lumières peut accueillir 45000 spectateurs.",
+    "points": 15
+  },
+  {
+    "id": "trivia-1",
+    "type": "trivia",
+    "category": "fun",
+    "difficulty": "easy",
+    "fact": "Le surnom 'Le Sorcier' donné à André Lambert vient de sa capacité à marquer de n'importe quelle position sur le terrain.",
+    "question": "Vrai ou Faux?",
+    "answer": true,
+    "points": 10
+  }
+]
+

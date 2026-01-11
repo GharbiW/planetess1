@@ -1,0 +1,131 @@
+[
+  {
+    "id": "player-1",
+    "name": "Attaquant Alpha",
+    "position": "forward",
+    "stats": {
+      "pace": 88,
+      "shooting": 90,
+      "passing": 75,
+      "dribbling": 85,
+      "defending": 40,
+      "physical": 78
+    },
+    "overall": 86,
+    "preferredFoot": "right",
+    "specialAbilities": ["finisseur", "vitesse"]
+  },
+  {
+    "id": "player-2",
+    "name": "Milieu Maestro",
+    "position": "midfielder",
+    "stats": {
+      "pace": 72,
+      "shooting": 75,
+      "passing": 92,
+      "dribbling": 88,
+      "defending": 70,
+      "physical": 68
+    },
+    "overall": 85,
+    "preferredFoot": "left",
+    "specialAbilities": ["playmaker", "vision"]
+  },
+  {
+    "id": "player-3",
+    "name": "Défenseur Roc",
+    "position": "defender",
+    "stats": {
+      "pace": 70,
+      "shooting": 45,
+      "passing": 68,
+      "dribbling": 60,
+      "defending": 90,
+      "physical": 88
+    },
+    "overall": 82,
+    "preferredFoot": "right",
+    "specialAbilities": ["tackling", "leadership"]
+  },
+  {
+    "id": "player-4",
+    "name": "Gardien Mur",
+    "position": "goalkeeper",
+    "stats": {
+      "diving": 88,
+      "handling": 86,
+      "kicking": 72,
+      "reflexes": 90,
+      "speed": 68,
+      "positioning": 87
+    },
+    "overall": 84,
+    "preferredFoot": "right",
+    "specialAbilities": ["reflexes", "one-on-one"]
+  },
+  {
+    "id": "player-5",
+    "name": "Ailier Foudre",
+    "position": "winger",
+    "stats": {
+      "pace": 94,
+      "shooting": 78,
+      "passing": 80,
+      "dribbling": 90,
+      "defending": 35,
+      "physical": 65
+    },
+    "overall": 84,
+    "preferredFoot": "left",
+    "specialAbilities": ["speed", "dribbling"]
+  },
+  {
+    "id": "player-6",
+    "name": "Milieu Défensif",
+    "position": "midfielder",
+    "stats": {
+      "pace": 74,
+      "shooting": 65,
+      "passing": 82,
+      "dribbling": 75,
+      "defending": 86,
+      "physical": 83
+    },
+    "overall": 81,
+    "preferredFoot": "right",
+    "specialAbilities": ["interception", "stamina"]
+  },
+  {
+    "id": "player-7",
+    "name": "Avant-Centre Pivot",
+    "position": "forward",
+    "stats": {
+      "pace": 70,
+      "shooting": 88,
+      "passing": 78,
+      "dribbling": 72,
+      "defending": 45,
+      "physical": 90
+    },
+    "overall": 83,
+    "preferredFoot": "right",
+    "specialAbilities": ["heading", "strength"]
+  },
+  {
+    "id": "player-8",
+    "name": "Latéral Offensif",
+    "position": "defender",
+    "stats": {
+      "pace": 84,
+      "shooting": 68,
+      "passing": 80,
+      "dribbling": 78,
+      "defending": 76,
+      "physical": 75
+    },
+    "overall": 80,
+    "preferredFoot": "left",
+    "specialAbilities": ["crossing", "stamina"]
+  }
+]
+

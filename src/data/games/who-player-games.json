@@ -1,0 +1,90 @@
+[
+  {
+    "id": "who-player-1",
+    "playerId": "player-1",
+    "playerName": "Attaquant Alpha",
+    "imageUrl": "/placeholder-user.jpg",
+    "hints": [
+      {
+        "type": "position",
+        "content": "Attaquant",
+        "pointsDeduction": 0
+      },
+      {
+        "type": "stats",
+        "content": "Vitesse: 88, Tir: 90",
+        "pointsDeduction": 25
+      },
+      {
+        "type": "number",
+        "content": "Numéro: 9",
+        "pointsDeduction": 50
+      },
+      {
+        "type": "name",
+        "content": "Nom complet",
+        "pointsDeduction": 75
+      }
+    ],
+    "difficulty": "easy"
+  },
+  {
+    "id": "who-player-2",
+    "playerId": "player-2",
+    "playerName": "Milieu Maestro",
+    "imageUrl": "/placeholder-user.jpg",
+    "hints": [
+      {
+        "type": "position",
+        "content": "Milieu de terrain",
+        "pointsDeduction": 0
+      },
+      {
+        "type": "stats",
+        "content": "Passe: 92, Dribble: 88",
+        "pointsDeduction": 25
+      },
+      {
+        "type": "number",
+        "content": "Numéro: 10",
+        "pointsDeduction": 50
+      },
+      {
+        "type": "name",
+        "content": "Nom complet",
+        "pointsDeduction": 75
+      }
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "who-player-3",
+    "playerId": "player-4",
+    "playerName": "Gardien Mur",
+    "imageUrl": "/placeholder-user.jpg",
+    "hints": [
+      {
+        "type": "position",
+        "content": "Gardien de but",
+        "pointsDeduction": 0
+      },
+      {
+        "type": "stats",
+        "content": "Réflexes: 90, Plongeon: 88",
+        "pointsDeduction": 25
+      },
+      {
+        "type": "number",
+        "content": "Numéro: 1",
+        "pointsDeduction": 50
+      },
+      {
+        "type": "name",
+        "content": "Nom complet",
+        "pointsDeduction": 75
+      }
+    ],
+    "difficulty": "easy"
+  }
+]
+

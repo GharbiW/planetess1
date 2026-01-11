@@ -1,0 +1,69 @@
+[
+  {
+    "id": "msg-1",
+    "chatId": "current-user-friend-1",
+    "senderId": "friend-1",
+    "recipientId": "current-user",
+    "content": "Salut! Tu vas au match demain?",
+    "type": "text",
+    "createdAt": "2025-01-14T19:30:00Z",
+    "isRead": true,
+    "readAt": "2025-01-14T19:35:00Z"
+  },
+  {
+    "id": "msg-2",
+    "chatId": "current-user-friend-1",
+    "senderId": "current-user",
+    "recipientId": "friend-1",
+    "content": "Oui! Je serai là dès 18h. Tu viens aussi?",
+    "type": "text",
+    "createdAt": "2025-01-14T19:35:00Z",
+    "isRead": true,
+    "readAt": "2025-01-14T19:36:00Z"
+  },
+  {
+    "id": "msg-3",
+    "chatId": "current-user-friend-1",
+    "senderId": "friend-1",
+    "recipientId": "current-user",
+    "content": "Parfait! On se retrouve devant l'entrée principale?",
+    "type": "text",
+    "createdAt": "2025-01-14T19:37:00Z",
+    "isRead": true,
+    "readAt": "2025-01-14T19:38:00Z"
+  },
+  {
+    "id": "msg-4",
+    "chatId": "current-user-friend-2",
+    "senderId": "current-user",
+    "recipientId": "friend-2",
+    "content": "Super article sur le mercato! Tu as déjà voté?",
+    "type": "text",
+    "createdAt": "2025-01-14T15:20:00Z",
+    "isRead": true,
+    "readAt": "2025-01-14T15:25:00Z"
+  },
+  {
+    "id": "msg-5",
+    "chatId": "current-user-friend-2",
+    "senderId": "friend-2",
+    "recipientId": "current-user",
+    "content": "Oui! J'ai voté pour Mbappé. Et toi?",
+    "type": "text",
+    "createdAt": "2025-01-14T15:26:00Z",
+    "isRead": false
+  },
+  {
+    "id": "msg-6",
+    "chatId": "current-user-friend-3",
+    "senderId": "friend-3",
+    "recipientId": "current-user",
+    "content": "Les stats de basketball de cette semaine sont incroyables! 📊",
+    "type": "text",
+    "createdAt": "2025-01-13T17:00:00Z",
+    "isRead": true,
+    "readAt": "2025-01-13T17:30:00Z"
+  }
+]
+
+

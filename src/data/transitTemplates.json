@@ -1,0 +1,217 @@
+[
+  {
+    "stadiumId": "stade-lumieres",
+    "originZone": "Lyon Centre",
+    "routes": [
+      {
+        "id": "route-zen",
+        "name": "Itinéraire Zen",
+        "type": "zen",
+        "summary": "Moins de marche, moins de changements",
+        "steps": [
+          {
+            "mode": "metro",
+            "from": "Gare Part-Dieu",
+            "to": "Gare de Vénissieux",
+            "line": "D",
+            "duration": 25,
+            "instructions": "Prendre la ligne D direction Gare de Vénissieux"
+          },
+          {
+            "mode": "bus",
+            "from": "Gare de Vénissieux",
+            "to": "Stade des Lumières",
+            "line": "47",
+            "duration": 15,
+            "instructions": "Bus 47 direction Décines, arrêt Stade"
+          },
+          {
+            "mode": "walk",
+            "from": "Arrêt Stade",
+            "to": "Entrée principale",
+            "duration": 3,
+            "distance": 200
+          }
+        ],
+        "totalTime": 43,
+        "totalCost": 2.10,
+        "walkingDistance": 200,
+        "changes": 1,
+        "tips": [
+          "Le bus 47 est renforcé les jours de match",
+          "Arrivez 60-90 minutes avant le coup d'envoi"
+        ],
+        "warnings": []
+      },
+      {
+        "id": "route-fast",
+        "name": "Itinéraire Rapide",
+        "type": "fast",
+        "summary": "Le plus rapide, même avec plus de marche",
+        "steps": [
+          {
+            "mode": "metro",
+            "from": "Gare Part-Dieu",
+            "to": "Gare de Vénissieux",
+            "line": "D",
+            "duration": 25
+          },
+          {
+            "mode": "walk",
+            "from": "Gare de Vénissieux",
+            "to": "Stade des Lumières",
+            "duration": 35,
+            "distance": 3500,
+            "instructions": "Marche directe depuis la gare (suivre les panneaux)"
+          }
+        ],
+        "totalTime": 60,
+        "totalCost": 2.10,
+        "walkingDistance": 3500,
+        "changes": 0,
+        "tips": [
+          "Plus rapide si vous êtes en forme",
+          "Suivez les autres supporters"
+        ],
+        "warnings": []
+      },
+      {
+        "id": "route-accessible",
+        "name": "Itinéraire Accessible PMR",
+        "type": "accessible",
+        "summary": "Adapté aux personnes à mobilité réduite",
+        "steps": [
+          {
+            "mode": "metro",
+            "from": "Gare Part-Dieu",
+            "to": "Gare de Vénissieux",
+            "line": "D",
+            "duration": 25,
+            "instructions": "Ascenseurs disponibles à toutes les stations"
+          },
+          {
+            "mode": "bus",
+            "from": "Gare de Vénissieux",
+            "to": "Stade des Lumières",
+            "line": "47",
+            "duration": 15,
+            "instructions": "Bus accessible PMR, arrêt dédié"
+          },
+          {
+            "mode": "walk",
+            "from": "Arrêt Stade",
+            "to": "Entrée PMR",
+            "duration": 2,
+            "distance": 100,
+            "instructions": "Accès direct à l'entrée PMR"
+          }
+        ],
+        "totalTime": 42,
+        "totalCost": 2.10,
+        "walkingDistance": 100,
+        "changes": 1,
+        "tips": [
+          "Réservation recommandée pour les places PMR",
+          "Contactez le stade pour l'accompagnement"
+        ],
+        "warnings": []
+      },
+      {
+        "id": "route-budget",
+        "name": "Itinéraire Budget Mini",
+        "type": "budget",
+        "summary": "Le moins cher, marche + bus",
+        "steps": [
+          {
+            "mode": "walk",
+            "from": "Lyon Centre",
+            "to": "Arrêt Bus 47",
+            "duration": 15,
+            "distance": 1200
+          },
+          {
+            "mode": "bus",
+            "from": "Arrêt Bus 47",
+            "to": "Stade des Lumières",
+            "line": "47",
+            "duration": 20
+          },
+          {
+            "mode": "walk",
+            "from": "Arrêt Stade",
+            "to": "Entrée principale",
+            "duration": 3,
+            "distance": 200
+          }
+        ],
+        "totalTime": 38,
+        "totalCost": 1.80,
+        "walkingDistance": 1400,
+        "changes": 0,
+        "tips": [
+          "Carte TCL journée : 5.50€",
+          "Gratuit pour les moins de 12 ans"
+        ],
+        "warnings": []
+      }
+    ],
+    "lastReturnDeparture": "2025-01-15T23:30:00Z",
+    "expectedCrowd": "high",
+    "recommendedExits": [
+      "Sortie Nord - Accès rapide métro",
+      "Sortie Sud - Moins de foule"
+    ],
+    "tips": [
+      "Dernier métro retour : 23h30",
+      "Bus de remplacement après 23h30",
+      "Station Part-Dieu peut être saturée → préférer Gare de Vénissieux"
+    ]
+  },
+  {
+    "stadiumId": "stade-lumieres",
+    "originZone": "Lyon Nord",
+    "routes": [
+      {
+        "id": "route-nord-zen",
+        "name": "Depuis Lyon Nord",
+        "type": "zen",
+        "summary": "Métro + Navette match",
+        "steps": [
+          {
+            "mode": "metro",
+            "from": "Vaulx-en-Velin La Soie",
+            "to": "Gare de Vénissieux",
+            "line": "A puis D",
+            "duration": 35,
+            "instructions": "Ligne A jusqu'à Part-Dieu, puis ligne D"
+          },
+          {
+            "mode": "bus",
+            "from": "Gare de Vénissieux",
+            "to": "Stade des Lumières",
+            "line": "47",
+            "duration": 15
+          }
+        ],
+        "totalTime": 50,
+        "totalCost": 2.10,
+        "walkingDistance": 200,
+        "changes": 2,
+        "tips": [
+          "Navette spéciale match depuis Vaulx-en-Velin"
+        ],
+        "warnings": [
+          "Station Vaulx-en-Velin peut être saturée → préfère Part-Dieu"
+        ]
+      }
+    ],
+    "lastReturnDeparture": "2025-01-15T23:30:00Z",
+    "expectedCrowd": "high",
+    "recommendedExits": ["Sortie Nord"],
+    "tips": [
+      "Parking disponible à Vaulx-en-Velin",
+      "Navette retour jusqu'à 00h30"
+    ]
+  }
+]
+

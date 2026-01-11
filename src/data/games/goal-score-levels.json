@@ -1,0 +1,48 @@
+[
+  {
+    "id": "goal-score-easy-1",
+    "difficulty": "easy",
+    "keeperSpeed": 2,
+    "defenderCount": 0,
+    "goalWidth": 80,
+    "timeLimit": 60,
+    "targetGoals": 3
+  },
+  {
+    "id": "goal-score-medium-1",
+    "difficulty": "medium",
+    "keeperSpeed": 4,
+    "defenderCount": 1,
+    "goalWidth": 70,
+    "timeLimit": 90,
+    "targetGoals": 5
+  },
+  {
+    "id": "goal-score-hard-1",
+    "difficulty": "hard",
+    "keeperSpeed": 6,
+    "defenderCount": 2,
+    "goalWidth": 60,
+    "timeLimit": 120,
+    "targetGoals": 8
+  },
+  {
+    "id": "goal-score-easy-2",
+    "difficulty": "easy",
+    "keeperSpeed": 2.5,
+    "defenderCount": 0,
+    "goalWidth": 75,
+    "timeLimit": 60,
+    "targetGoals": 4
+  },
+  {
+    "id": "goal-score-medium-2",
+    "difficulty": "medium",
+    "keeperSpeed": 5,
+    "defenderCount": 2,
+    "goalWidth": 65,
+    "timeLimit": 90,
+    "targetGoals": 6
+  }
+]
+

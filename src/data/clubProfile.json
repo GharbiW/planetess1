@@ -1,0 +1,22 @@
+{
+  "id": "olympique-bleu",
+  "name": "Olympique Bleu",
+  "shortName": "OB",
+  "founded": 1925,
+  "colors": {
+    "primary": "#0066cc",
+    "secondary": "#ffffff",
+    "accent": "#ffcc00"
+  },
+  "slogan": "La Passion en Bleu",
+  "shortBio": "Club de football français fondé en 1925, basé à Paris. L'Olympique Bleu a marqué l'histoire du football français avec 12 titres nationaux, 8 coupes et 3 trophées internationaux. Reconnu pour son style de jeu offensif et sa passion pour le beau jeu, le club compte parmi les institutions les plus respectées du football hexagonal.",
+  "stadium": "Stade des Lumières",
+  "capacity": 45000,
+  "achievements": {
+    "nationalTitles": 12,
+    "cupWins": 8,
+    "internationalTrophies": 3
+  },
+  "motto": "Ensemble vers la victoire"
+}
+

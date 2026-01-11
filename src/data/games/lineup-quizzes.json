@@ -1,0 +1,131 @@
+[
+  {
+    "id": "lineup-1",
+    "matchId": "match-1979-final",
+    "matchDate": "1979-05-24",
+    "opponent": "FC Europa",
+    "formation": "4-4-2",
+    "correctLineup": [
+      {
+        "position": "GK",
+        "playerId": "player-4",
+        "playerName": "Gardien Mur"
+      },
+      {
+        "position": "LB",
+        "playerId": "player-8",
+        "playerName": "Latéral Offensif"
+      },
+      {
+        "position": "CB",
+        "playerId": "player-3",
+        "playerName": "Défenseur Roc"
+      },
+      {
+        "position": "CB",
+        "playerId": "player-8",
+        "playerName": "Latéral Offensif"
+      },
+      {
+        "position": "RB",
+        "playerId": "player-8",
+        "playerName": "Latéral Offensif"
+      },
+      {
+        "position": "LM",
+        "playerId": "player-5",
+        "playerName": "Ailier Foudre"
+      },
+      {
+        "position": "CM",
+        "playerId": "player-2",
+        "playerName": "Milieu Maestro"
+      },
+      {
+        "position": "CM",
+        "playerId": "player-6",
+        "playerName": "Milieu Défensif"
+      },
+      {
+        "position": "RM",
+        "playerId": "player-5",
+        "playerName": "Ailier Foudre"
+      },
+      {
+        "position": "ST",
+        "playerId": "player-1",
+        "playerName": "Attaquant Alpha"
+      },
+      {
+        "position": "ST",
+        "playerId": "player-7",
+        "playerName": "Avant-Centre Pivot"
+      }
+    ]
+  },
+  {
+    "id": "lineup-2",
+    "matchId": "match-2005-continental",
+    "matchDate": "2005-05-18",
+    "opponent": "Real Iberia",
+    "formation": "4-3-3",
+    "correctLineup": [
+      {
+        "position": "GK",
+        "playerId": "player-4",
+        "playerName": "Gardien Mur"
+      },
+      {
+        "position": "LB",
+        "playerId": "player-8",
+        "playerName": "Latéral Offensif"
+      },
+      {
+        "position": "CB",
+        "playerId": "player-3",
+        "playerName": "Défenseur Roc"
+      },
+      {
+        "position": "CB",
+        "playerId": "player-8",
+        "playerName": "Latéral Offensif"
+      },
+      {
+        "position": "RB",
+        "playerId": "player-8",
+        "playerName": "Latéral Offensif"
+      },
+      {
+        "position": "CDM",
+        "playerId": "player-6",
+        "playerName": "Milieu Défensif"
+      },
+      {
+        "position": "CM",
+        "playerId": "player-2",
+        "playerName": "Milieu Maestro"
+      },
+      {
+        "position": "CM",
+        "playerId": "player-2",
+        "playerName": "Milieu Maestro"
+      },
+      {
+        "position": "LW",
+        "playerId": "player-5",
+        "playerName": "Ailier Foudre"
+      },
+      {
+        "position": "ST",
+        "playerId": "player-1",
+        "playerName": "Attaquant Alpha"
+      },
+      {
+        "position": "RW",
+        "playerId": "player-5",
+        "playerName": "Ailier Foudre"
+      }
+    ]
+  }
+]
+

@@ -1,0 +1,89 @@
+[
+  {
+    "id": "routine-cardio-1",
+    "name": "Course Intensive",
+    "type": "cardio",
+    "duration": 30,
+    "intensity": "high",
+    "exercises": [
+      { "name": "Échauffement", "duration": 5, "description": "Jogging léger" },
+      { "name": "Sprints", "duration": 20, "description": "8x 100m avec récupération" },
+      { "name": "Retour au calme", "duration": 5, "description": "Marche active" }
+    ],
+    "caloriesEstimate": 350,
+    "tips": "Hydratez-vous bien avant et après"
+  },
+  {
+    "id": "routine-strength-1",
+    "name": "Force Explosive",
+    "type": "strength",
+    "duration": 45,
+    "intensity": "high",
+    "exercises": [
+      { "name": "Squats sautés", "reps": "4x12", "description": "Force des jambes" },
+      { "name": "Pompes explosives", "reps": "4x10", "description": "Puissance du haut du corps" },
+      { "name": "Fentes alternées", "reps": "3x20", "description": "Équilibre et force" },
+      { "name": "Planche", "duration": 3, "description": "3x 1min - Gainage core" }
+    ],
+    "caloriesEstimate": 400,
+    "tips": "Concentrez-vous sur l'explosivité du mouvement"
+  },
+  {
+    "id": "routine-mobility-1",
+    "name": "Mobilité & Récupération",
+    "type": "mobility",
+    "duration": 25,
+    "intensity": "low",
+    "exercises": [
+      { "name": "Étirements dynamiques", "duration": 8, "description": "Tout le corps" },
+      { "name": "Yoga flow", "duration": 12, "description": "Postures de récupération" },
+      { "name": "Foam rolling", "duration": 5, "description": "Massage des fascias" }
+    ],
+    "caloriesEstimate": 100,
+    "tips": "Idéal après un entraînement intense ou un match"
+  },
+  {
+    "id": "routine-cardio-2",
+    "name": "Endurance Fondamentale",
+    "type": "cardio",
+    "duration": 60,
+    "intensity": "medium",
+    "exercises": [
+      { "name": "Course continue", "duration": 50, "description": "Allure confortable" },
+      { "name": "Accélérations", "duration": 5, "description": "5x 30sec rapide" },
+      { "name": "Retour au calme", "duration": 5, "description": "Marche" }
+    ],
+    "caloriesEstimate": 500,
+    "tips": "Maintenez une allure permettant de parler"
+  },
+  {
+    "id": "routine-hiit-1",
+    "name": "HIIT Football",
+    "type": "hiit",
+    "duration": 20,
+    "intensity": "very-high",
+    "exercises": [
+      { "name": "Burpees", "reps": "45sec on / 15sec off", "rounds": 4 },
+      { "name": "Mountain climbers", "reps": "45sec on / 15sec off", "rounds": 4 },
+      { "name": "Jump squats", "reps": "45sec on / 15sec off", "rounds": 4 }
+    ],
+    "caloriesEstimate": 300,
+    "tips": "Donnez tout pendant les 45 secondes d'effort"
+  },
+  {
+    "id": "routine-core-1",
+    "name": "Renforcement Core",
+    "type": "strength",
+    "duration": 30,
+    "intensity": "medium",
+    "exercises": [
+      { "name": "Planche frontale", "duration": 3, "description": "3x 1min" },
+      { "name": "Planche latérale", "duration": 2, "description": "2x 45sec chaque côté" },
+      { "name": "Russian twists", "reps": "3x30", "description": "Rotation du buste" },
+      { "name": "Dead bug", "reps": "3x20", "description": "Coordination core" }
+    ],
+    "caloriesEstimate": 200,
+    "tips": "Le core est essentiel pour la puissance et la prévention des blessures"
+  }
+]
+

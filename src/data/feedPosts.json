@@ -1,0 +1,105 @@
+[
+  {
+    "id": "post-1",
+    "userId": "current-user",
+    "author": {
+      "id": "current-user",
+      "handle": "fan_bleu_42",
+      "displayName": "Jean Bleu",
+      "profilePicture": "/placeholder-user.jpg",
+      "isVerified": false
+    },
+    "content": "Quel match incroyable hier soir! 🔵⚪ L'équipe a montré un caractère exceptionnel. Fiers de nos bleus! #OlympiqueBleu #Victoire",
+    "images": ["/placeholder.jpg"],
+    "createdAt": "2025-01-14T20:30:00Z",
+    "likes": 45,
+    "comments": 8,
+    "shares": 12,
+    "likedBy": ["friend-1", "friend-2"],
+    "tags": ["OlympiqueBleu", "Victoire"],
+    "type": "image",
+    "visibility": "public"
+  },
+  {
+    "id": "post-2",
+    "userId": "friend-1",
+    "author": {
+      "id": "friend-1",
+      "handle": "marie_fan",
+      "displayName": "Marie Dubois",
+      "profilePicture": "/placeholder-user.jpg",
+      "isVerified": false
+    },
+    "content": "Superbe match de handball aujourd'hui! L'équipe féminine était au top! 🏆",
+    "createdAt": "2025-01-14T18:15:00Z",
+    "likes": 32,
+    "comments": 5,
+    "shares": 7,
+    "likedBy": ["current-user"],
+    "tags": ["Handball", "Féminin"],
+    "type": "text",
+    "visibility": "public"
+  },
+  {
+    "id": "post-3",
+    "userId": "friend-2",
+    "author": {
+      "id": "friend-2",
+      "handle": "pierre_ob",
+      "displayName": "Pierre Martin",
+      "profilePicture": "/placeholder-user.jpg",
+      "isVerified": true
+    },
+    "content": "Enfin le mercato d'été arrive! J'ai déjà voté pour mon joueur préféré. Et vous? 👀",
+    "createdAt": "2025-01-14T14:20:00Z",
+    "likes": 67,
+    "comments": 23,
+    "shares": 15,
+    "likedBy": ["current-user", "friend-1"],
+    "tags": ["Mercato", "Vote"],
+    "type": "text",
+    "visibility": "public"
+  },
+  {
+    "id": "post-4",
+    "userId": "current-user",
+    "author": {
+      "id": "current-user",
+      "handle": "fan_bleu_42",
+      "displayName": "Jean Bleu",
+      "profilePicture": "/placeholder-user.jpg",
+      "isVerified": false
+    },
+    "content": "Préparation de la journée au stade demain! Qui d'autre y sera? 🏟️",
+    "createdAt": "2025-01-13T22:00:00Z",
+    "likes": 28,
+    "comments": 15,
+    "shares": 9,
+    "likedBy": ["friend-2", "friend-3"],
+    "tags": ["Stade", "Match"],
+    "type": "text",
+    "visibility": "friends"
+  },
+  {
+    "id": "post-5",
+    "userId": "friend-3",
+    "author": {
+      "id": "friend-3",
+      "handle": "sophie_sport",
+      "displayName": "Sophie Bernard",
+      "profilePicture": "/placeholder-user.jpg",
+      "isVerified": false
+    },
+    "content": "Les statistiques de cette saison sont impressionnantes! 📊 Notre équipe de basketball est en feu! 🔥",
+    "images": ["/placeholder.jpg"],
+    "createdAt": "2025-01-13T16:45:00Z",
+    "likes": 54,
+    "comments": 12,
+    "shares": 18,
+    "likedBy": ["current-user"],
+    "tags": ["Basketball", "Stats"],
+    "type": "image",
+    "visibility": "public"
+  }
+]
+

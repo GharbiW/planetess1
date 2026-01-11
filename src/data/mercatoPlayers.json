@@ -1,0 +1,233 @@
+[
+  {
+    "id": "player-mbappe",
+    "name": "Kylian Mbappé",
+    "position": "forward",
+    "age": 25,
+    "nationality": "France",
+    "club": "Paris Saint-Germain",
+    "marketValueLabel": "180M€",
+    "strengths": [
+      "Vitesse exceptionnelle",
+      "Finition remarquable",
+      "Expérience internationale",
+      "Leader sur le terrain"
+    ],
+    "risks": [
+      "Coût de transfert très élevé",
+      "Salaires importants",
+      "Concurrence internationale"
+    ],
+    "photo": "/striker-portrait.jpg",
+    "tags": ["pace", "finisher", "leader", "star"],
+    "highlightsText": "Attaquant de classe mondiale, champion du monde 2018. Vitesse de pointe, capacité à marquer dans les moments décisifs, et expérience au plus haut niveau européen."
+  },
+  {
+    "id": "player-pedri",
+    "name": "Pedri",
+    "position": "midfielder",
+    "age": 21,
+    "nationality": "Espagne",
+    "club": "FC Barcelona",
+    "marketValueLabel": "100M€",
+    "strengths": [
+      "Vision de jeu exceptionnelle",
+      "Technique irréprochable",
+      "Jeune et prometteur",
+      "Maîtrise du tempo"
+    ],
+    "risks": [
+      "Prix élevé",
+      "Clause libératoire complexe",
+      "Intérêt de nombreux clubs"
+    ],
+    "photo": "/midfielder-portrait.jpg",
+    "tags": ["playmaker", "creative", "young", "technique"],
+    "highlightsText": "Milieu de terrain créatif, considéré comme l'un des meilleurs jeunes talents d'Europe. Passe précise, vision panoramique, et capacité à créer des occasions."
+  },
+  {
+    "id": "player-de-ligt",
+    "name": "Matthijs de Ligt",
+    "position": "defender",
+    "age": 24,
+    "nationality": "Pays-Bas",
+    "club": "Bayern Munich",
+    "marketValueLabel": "65M€",
+    "strengths": [
+      "Défense solide",
+      "Leadership défensif",
+      "Jeune mais expérimenté",
+      "Bonne relance"
+    ],
+    "risks": [
+      "Prix de transfert important",
+      "Concurrence pour sa signature"
+    ],
+    "photo": "/defender-portrait.jpg",
+    "tags": ["defensive", "leader", "young", "solid"],
+    "highlightsText": "Défenseur central de grande qualité, capable de renforcer considérablement la défense de l'Olympique Bleu. Aérien, solide dans les duels, et bon relanceur."
+  },
+  {
+    "id": "player-musiala",
+    "name": "Jamal Musiala",
+    "position": "midfielder",
+    "age": 21,
+    "nationality": "Allemagne",
+    "club": "Bayern Munich",
+    "marketValueLabel": "110M€",
+    "strengths": [
+      "Polyvalence (milieu/ailier)",
+      "Dribble excellent",
+      "Jeune talent confirmé",
+      "Créativité offensive"
+    ],
+    "risks": [
+      "Prix très élevé",
+      "Bayern réticent à vendre",
+      "Clause libératoire élevée"
+    ],
+    "photo": "/attacking-midfielder-portrait.jpg",
+    "tags": ["creative", "versatile", "dribbler", "young"],
+    "highlightsText": "Milieu offensif très prometteur, capable de jouer sur plusieurs postes. Dribbleur exceptionnel, passe décisive, et vision du jeu remarquable pour son âge."
+  },
+  {
+    "id": "player-cancelo",
+    "name": "João Cancelo",
+    "position": "defender",
+    "age": 30,
+    "nationality": "Portugal",
+    "club": "Manchester City",
+    "marketValueLabel": "50M€",
+    "strengths": [
+      "Latéral offensif complet",
+      "Expérience au plus haut niveau",
+      "Centres de qualité",
+      "Polyvalence (gauche/droite)"
+    ],
+    "risks": [
+      "Âge (30 ans)",
+      "Salaire important",
+      "Manchester City pourrait vouloir le garder"
+    ],
+    "photo": "/right-back-portrait.jpg",
+    "tags": ["versatile", "experienced", "offensive", "crossing"],
+    "highlightsText": "Latéral moderne, capable de contribuer autant en défense qu'en attaque. Centres précis, capacité à remonter le terrain, et expérience en Ligue des Champions."
+  },
+  {
+    "id": "player-martinez",
+    "name": "Emiliano Martínez",
+    "position": "goalkeeper",
+    "age": 32,
+    "nationality": "Argentine",
+    "club": "Aston Villa",
+    "marketValueLabel": "35M€",
+    "strengths": [
+      "Champion du monde 2022",
+      "Arrêts décisifs",
+      "Leader dans la surface",
+      "Expérience internationale"
+    ],
+    "risks": [
+      "Âge (32 ans)",
+      "Prix de transfert",
+      "Aston Villa pourrait vouloir le garder"
+    ],
+    "photo": "/goalkeeper-portrait.jpg",
+    "tags": ["experienced", "leader", "world-cup", "saves"],
+    "highlightsText": "Gardien expérimenté, héros de la Coupe du Monde 2022. Arrêts décisifs, leadership dans la surface, et capacité à rassurer toute une défense."
+  },
+  {
+    "id": "player-bellingham",
+    "name": "Jude Bellingham",
+    "position": "midfielder",
+    "age": 21,
+    "nationality": "Angleterre",
+    "club": "Real Madrid",
+    "marketValueLabel": "150M€",
+    "strengths": [
+      "Jeune talent exceptionnel",
+      "Polyvalence (milieu offensif/défensif)",
+      "Leadership précoce",
+      "Buts importants"
+    ],
+    "risks": [
+      "Prix très élevé",
+      "Real Madrid ne voudra pas vendre",
+      "Clause libératoire astronomique"
+    ],
+    "photo": "/midfielder-portrait.jpg",
+    "tags": ["star", "young", "versatile", "leader"],
+    "highlightsText": "Milieu de terrain exceptionnel, considéré comme l'un des meilleurs jeunes joueurs au monde. Technique, physique, et buteur. Leader naturel sur le terrain."
+  },
+  {
+    "id": "player-vinicius",
+    "name": "Vinícius Júnior",
+    "position": "winger",
+    "age": 24,
+    "nationality": "Brésil",
+    "club": "Real Madrid",
+    "marketValueLabel": "120M€",
+    "strengths": [
+      "Vitesse et dribble exceptionnels",
+      "Buts décisifs",
+      "Expérience Ligue des Champions",
+      "Jeune mais confirmé"
+    ],
+    "risks": [
+      "Prix très élevé",
+      "Real Madrid réticent",
+      "Intérêt de nombreux clubs"
+    ],
+    "photo": "/winger-portrait.jpg",
+    "tags": ["pace", "dribbler", "finisher", "champions-league"],
+    "highlightsText": "Ailier de classe mondiale, connu pour sa vitesse, son dribble, et sa capacité à marquer dans les moments importants. Expérience au plus haut niveau européen."
+  },
+  {
+    "id": "player-gvardiol",
+    "name": "Joško Gvardiol",
+    "position": "defender",
+    "age": 22,
+    "nationality": "Croatie",
+    "club": "Manchester City",
+    "marketValueLabel": "80M€",
+    "strengths": [
+      "Jeune défenseur prometteur",
+      "Défense solide",
+      "Bonne relance",
+      "Expérience internationale"
+    ],
+    "risks": [
+      "Prix élevé récemment payé par City",
+      "City pourrait vouloir le garder"
+    ],
+    "photo": "/defender-portrait-2.jpg",
+    "tags": ["young", "solid", "ball-playing", "defensive"],
+    "highlightsText": "Défenseur central jeune mais déjà expérimenté au plus haut niveau. Solide défensivement, bon relanceur, et capable de s'adapter rapidement."
+  },
+  {
+    "id": "player-haaland",
+    "name": "Erling Haaland",
+    "position": "forward",
+    "age": 24,
+    "nationality": "Norvège",
+    "club": "Manchester City",
+    "marketValueLabel": "180M€",
+    "strengths": [
+      "Buts en série",
+      "Physique impressionnant",
+      "Instinct de buteur",
+      "Jeune et au sommet"
+    ],
+    "risks": [
+      "Prix astronomique",
+      "City ne voudra jamais vendre",
+      "Clause libératoire très élevée",
+      "Salaires énormes"
+    ],
+    "photo": "/striker-portrait.jpg",
+    "tags": ["finisher", "physical", "young", "star"],
+    "highlightsText": "Buteur né, capable de marquer dans n'importe quelle situation. Physique impressionnant, instinct de buteur exceptionnel, et déjà légende à son âge."
+  }
+]
+
+

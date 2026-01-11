@@ -1,0 +1,81 @@
+[
+  {
+    "id": "current-user",
+    "handle": "fan_bleu_42",
+    "displayName": "Jean Bleu",
+    "bio": "Passionné de football depuis toujours! 🔵⚪ Support inconditionnel de l'Olympique Bleu depuis 2010. Go OB!",
+    "profilePicture": "/placeholder-user.jpg",
+    "coverImage": "/basketball-center.jpg",
+    "location": "Lyon, France",
+    "joinedDate": "2020-03-15T00:00:00Z",
+    "favoriteSport": "football",
+    "favoritePlayer": "Jean Marceau",
+    "stats": {
+      "postsCount": 42,
+      "friendsCount": 156,
+      "followersCount": 289,
+      "followingCount": 234
+    },
+    "badges": ["premium", "veteran"],
+    "isVerified": false
+  },
+  {
+    "id": "friend-1",
+    "handle": "marie_fan",
+    "displayName": "Marie Dubois",
+    "bio": "Fan du handball! Go team! 🤾‍♀️",
+    "profilePicture": "/placeholder-user.jpg",
+    "coverImage": "/basketball-forward.jpg",
+    "location": "Paris, France",
+    "joinedDate": "2021-06-20T00:00:00Z",
+    "favoriteSport": "handball",
+    "stats": {
+      "postsCount": 28,
+      "friendsCount": 98,
+      "followersCount": 156,
+      "followingCount": 187
+    },
+    "badges": ["top-fan"],
+    "isVerified": false
+  },
+  {
+    "id": "friend-2",
+    "handle": "pierre_ob",
+    "displayName": "Pierre Martin",
+    "bio": "Supporteur historique depuis 1985. Des souvenirs inoubliables au stade!",
+    "profilePicture": "/placeholder-user.jpg",
+    "coverImage": "/basketball-guard.jpg",
+    "location": "Lyon, France",
+    "joinedDate": "2019-01-10T00:00:00Z",
+    "favoriteSport": "football",
+    "stats": {
+      "postsCount": 156,
+      "friendsCount": 342,
+      "followersCount": 567,
+      "followingCount": 412
+    },
+    "badges": ["veteran", "premium", "top-fan"],
+    "isVerified": true
+  },
+  {
+    "id": "friend-3",
+    "handle": "sophie_sport",
+    "displayName": "Sophie Bernard",
+    "bio": "Basketball fan! 🏀 Passionnée par tous les sports de l'Olympique Bleu.",
+    "profilePicture": "/placeholder-user.jpg",
+    "coverImage": "/basketball-center.jpg",
+    "location": "Marseille, France",
+    "joinedDate": "2022-09-05T00:00:00Z",
+    "favoriteSport": "basketball",
+    "stats": {
+      "postsCount": 73,
+      "friendsCount": 201,
+      "followersCount": 334,
+      "followingCount": 298
+    },
+    "badges": ["premium"],
+    "isVerified": false
+  }
+]
+
+

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "stade-lumieres",
+    "name": "Stade des Lumières",
+    "address": "10 Avenue Simone Veil, 69150 Décines-Charpieu",
+    "city": "Lyon",
+    "capacity": 59186,
+    "transitHints": [
+      "Métro ligne D jusqu'à Gare de Vénissieux, puis bus 47",
+      "Tram T3 jusqu'à Décines Centre, puis navette match",
+      "Park & Ride disponible à Vénissieux"
+    ],
+    "nearbyStops": [
+      {
+        "name": "Gare de Vénissieux",
+        "type": "metro",
+        "lines": ["D"],
+        "distance": 3500,
+        "walkingTime": 45
+      },
+      {
+        "name": "Décines Centre",
+        "type": "tram",
+        "lines": ["T3"],
+        "distance": 1200,
+        "walkingTime": 15
+      },
+      {
+        "name": "P+R Vénissieux",
+        "type": "park-ride",
+        "lines": [],
+        "distance": 4000,
+        "walkingTime": 50
+      }
+    ],
+    "parkingZones": [
+      "Zone A - Proche stade (payant)",
+      "Zone B - Parking relais",
+      "Zone C - Autour du stade (gratuit, 15-20 min à pied)"
+    ],
+    "defaultZone": "Zone autour du stade"
+  }
+]
+

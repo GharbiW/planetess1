@@ -1,0 +1,87 @@
+[
+  {
+    "id": "rdv-lyon-centre-parking",
+    "name": "Parking Centre Commercial Part-Dieu",
+    "type": "parking",
+    "address": "Centre Commercial Part-Dieu, 69003 Lyon",
+    "city": "Lyon",
+    "zone": "Lyon Centre",
+    "coordinates": {
+      "lat": 45.7606,
+      "lng": 4.8604
+    },
+    "description": "Grand parking, facile d'accès, proche métro",
+    "isPartner": false
+  },
+  {
+    "id": "rdv-lyon-nord-metro",
+    "name": "Station Métro Vaulx-en-Velin La Soie",
+    "type": "metro",
+    "address": "Avenue de la République, 69120 Vaulx-en-Velin",
+    "city": "Lyon",
+    "zone": "Lyon Nord",
+    "coordinates": {
+      "lat": 45.7819,
+      "lng": 4.9208
+    },
+    "description": "Station de métro principale, parking disponible",
+    "isPartner": false
+  },
+  {
+    "id": "rdv-lyon-sud-rondpoint",
+    "name": "Rond-Point de Vénissieux",
+    "type": "roundabout",
+    "address": "Rond-Point de Vénissieux, 69200 Vénissieux",
+    "city": "Lyon",
+    "zone": "Lyon Sud",
+    "coordinates": {
+      "lat": 45.6994,
+      "lng": 4.8881
+    },
+    "description": "Point de rendez-vous connu, facile à trouver",
+    "isPartner": false
+  },
+  {
+    "id": "rdv-cafe-partenaire",
+    "name": "Café des Supporters",
+    "type": "cafe",
+    "address": "15 Rue de la République, 69002 Lyon",
+    "city": "Lyon",
+    "zone": "Lyon Centre",
+    "coordinates": {
+      "lat": 45.7640,
+      "lng": 4.8357
+    },
+    "description": "Café partenaire du club, ambiance fan",
+    "isPartner": true
+  },
+  {
+    "id": "rdv-aire-autoroute",
+    "name": "Aire de Service A6 - Vénissieux",
+    "type": "highway",
+    "address": "A6, Sortie 5, 69200 Vénissieux",
+    "city": "Lyon",
+    "zone": "Lyon Sud",
+    "coordinates": {
+      "lat": 45.6900,
+      "lng": 4.8700
+    },
+    "description": "Idéal pour les fans venant de loin",
+    "isPartner": false
+  },
+  {
+    "id": "rdv-lyon-est-parking",
+    "name": "Parking Gare Part-Dieu",
+    "type": "parking",
+    "address": "Gare Part-Dieu, 69003 Lyon",
+    "city": "Lyon",
+    "zone": "Lyon Est",
+    "coordinates": {
+      "lat": 45.7606,
+      "lng": 4.8604
+    },
+    "description": "Proche gare, connexions faciles",
+    "isPartner": false
+  }
+]
+

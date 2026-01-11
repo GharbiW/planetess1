@@ -1,0 +1,36 @@
+[
+  {
+    "windowId": "summer-2025",
+    "playerIds": [
+      "player-mbappe",
+      "player-pedri",
+      "player-de-ligt",
+      "player-musiala",
+      "player-cancelo",
+      "player-martinez",
+      "player-vinicius",
+      "player-gvardiol"
+    ]
+  },
+  {
+    "windowId": "winter-2026",
+    "playerIds": [
+      "player-de-ligt",
+      "player-cancelo",
+      "player-martinez",
+      "player-gvardiol"
+    ]
+  },
+  {
+    "windowId": "summer-2024",
+    "playerIds": [
+      "player-mbappe",
+      "player-pedri",
+      "player-bellingham",
+      "player-vinicius",
+      "player-haaland"
+    ]
+  }
+]
+
+

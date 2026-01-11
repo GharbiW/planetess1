@@ -1,0 +1,105 @@
+[
+  {
+    "id": "post-1",
+    "userId": "user-seed-1",
+    "username": "BleuPassion",
+    "avatar": "/placeholder-user.jpg",
+    "content": "Quelle performance hier soir! Le milieu de terrain était exceptionnel. 🔥",
+    "timestamp": "2026-01-09T18:30:00Z",
+    "likes": 45,
+    "comments": 12,
+    "category": "match-analysis",
+    "tags": ["performance", "milieu"]
+  },
+  {
+    "id": "post-2",
+    "userId": "user-seed-2",
+    "username": "TactiquePro",
+    "avatar": "/placeholder-user.jpg",
+    "content": "Analyse tactique: Le passage au 3-4-3 en seconde mi-temps a changé la donne. L'entraîneur a eu raison.",
+    "timestamp": "2026-01-09T20:15:00Z",
+    "likes": 67,
+    "comments": 23,
+    "category": "tactics",
+    "tags": ["tactique", "analyse"]
+  },
+  {
+    "id": "post-3",
+    "userId": "user-seed-3",
+    "username": "HistoireOB",
+    "avatar": "/placeholder-user.jpg",
+    "content": "Il y a exactement 47 ans, André Lambert marquait son premier but pour le club. Quelle légende! ⭐",
+    "timestamp": "2026-01-09T14:00:00Z",
+    "likes": 89,
+    "comments": 15,
+    "category": "history",
+    "tags": ["histoire", "légendes"]
+  },
+  {
+    "id": "post-4",
+    "userId": "user-seed-4",
+    "username": "MercatoInfo",
+    "avatar": "/placeholder-user.jpg",
+    "content": "Rumeur: Un jeune talent de l'académie pourrait signer son premier contrat pro la semaine prochaine.",
+    "timestamp": "2026-01-09T10:30:00Z",
+    "likes": 102,
+    "comments": 34,
+    "category": "transfer",
+    "tags": ["mercato", "académie"]
+  },
+  {
+    "id": "post-5",
+    "userId": "user-seed-5",
+    "username": "UltrasBleus",
+    "avatar": "/placeholder-user.jpg",
+    "content": "Préparation du tifo pour le prochain derby en cours! Ça va être énorme 💪",
+    "timestamp": "2026-01-08T22:00:00Z",
+    "likes": 156,
+    "comments": 28,
+    "category": "supporters",
+    "tags": ["tifo", "derby"]
+  },
+  {
+    "id": "art-1",
+    "userId": "user-seed-6",
+    "username": "ArtisteFan",
+    "avatar": "/placeholder-user.jpg",
+    "content": "Ma dernière création: portrait digital de Paulo Santos! 🎨",
+    "imageUrl": "/midfielder-portrait.jpg",
+    "timestamp": "2026-01-08T16:00:00Z",
+    "likes": 234,
+    "comments": 41,
+    "category": "fan-art",
+    "tags": ["art", "portrait"],
+    "type": "artwork"
+  },
+  {
+    "id": "art-2",
+    "userId": "user-seed-7",
+    "username": "DesignBleu",
+    "avatar": "/placeholder-user.jpg",
+    "content": "Concept de maillot third pour la saison prochaine - inspiré des années 70",
+    "imageUrl": "/placeholder.jpg",
+    "timestamp": "2026-01-07T19:30:00Z",
+    "likes": 189,
+    "comments": 52,
+    "category": "fan-art",
+    "tags": ["design", "maillot"],
+    "type": "artwork"
+  },
+  {
+    "id": "art-3",
+    "userId": "user-seed-8",
+    "username": "PhotoFan",
+    "avatar": "/placeholder-user.jpg",
+    "content": "Photo du stade au coucher de soleil - mon endroit préféré au monde ☀️",
+    "imageUrl": "/placeholder.jpg",
+    "timestamp": "2026-01-07T18:00:00Z",
+    "likes": 312,
+    "comments": 38,
+    "category": "fan-art",
+    "tags": ["photo", "stade"],
+    "type": "photo"
+  }
+]
+

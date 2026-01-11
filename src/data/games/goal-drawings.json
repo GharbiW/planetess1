@@ -1,0 +1,54 @@
+[
+  {
+    "id": "goal-draw-1",
+    "matchId": "match-1979-final",
+    "matchDate": "1979-05-24",
+    "goalDescription": "André Lambert marque le but de la victoire après une passe de Marceau. Frappe depuis le bord de la surface de réparation qui se loge dans la lucarne.",
+    "fieldCoordinates": [
+      { "x": 150, "y": 400 },
+      { "x": 180, "y": 380 },
+      { "x": 220, "y": 350 },
+      { "x": 260, "y": 320 },
+      { "x": 300, "y": 280 },
+      { "x": 340, "y": 240 },
+      { "x": 380, "y": 200 }
+    ],
+    "playerName": "André Lambert",
+    "opponent": "FC Europa",
+    "difficulty": "medium"
+  },
+  {
+    "id": "goal-draw-2",
+    "matchId": "match-2005-continental",
+    "matchDate": "2005-05-18",
+    "goalDescription": "Paulo Santos ouvre le score avec une frappe enroulée depuis l'extérieur de la surface. Le ballon prend une trajectoire courbe qui contourne le gardien.",
+    "fieldCoordinates": [
+      { "x": 200, "y": 350 },
+      { "x": 240, "y": 340 },
+      { "x": 280, "y": 325 },
+      { "x": 320, "y": 300 },
+      { "x": 360, "y": 270 },
+      { "x": 400, "y": 230 }
+    ],
+    "playerName": "Paulo Santos",
+    "opponent": "Real Iberia",
+    "difficulty": "hard"
+  },
+  {
+    "id": "goal-draw-3",
+    "matchId": "match-1992-dramatic",
+    "matchDate": "1992-06-15",
+    "goalDescription": "Marc Fontaine marque le but décisif en prolongation. Frappe puissante depuis le point de penalty.",
+    "fieldCoordinates": [
+      { "x": 300, "y": 300 },
+      { "x": 320, "y": 280 },
+      { "x": 340, "y": 250 },
+      { "x": 360, "y": 220 },
+      { "x": 380, "y": 200 }
+    ],
+    "playerName": "Marc Fontaine",
+    "opponent": "Athletic Sud",
+    "difficulty": "easy"
+  }
+]
+
