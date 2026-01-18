@@ -1,20 +1,22 @@
 "use client"
 
-import { Home, Radio, Users, User } from "lucide-react"
 import Link from "next/link"
 import { usePathname } from "next/navigation"
+import { motion } from "framer-motion"
+import { Home, Radio, Trophy, Users, User } from "lucide-react"
 import { useLanguage } from "@/lib/language-context"
+
+const navItems = [
+  { href: "/home", icon: Home, labelKey: "home" },
+  { href: "/tv", icon: Radio, label: "TV", hasLive: true },
+  { href: "/club", icon: Trophy, labelKey: "club" },
+  { href: "/community", icon: Users, labelKey: "community" },
+  { href: "/profile", icon: User, labelKey: "profile" },
+]
 
 export function BottomNav() {
   const pathname = usePathname()
   const { t } = useLanguage()
-
-  const navItems = [
-    { href: "/home", icon: Home, labelKey: "home" },
-    { href: "/tv", icon: Radio, label: "LETOILE TV", hasLive: true },
-    { href: "/community", icon: Users, labelKey: "community" },
-    { href: "/profile", icon: User, labelKey: "profile" },
-  ]
 
   const isActive = (href: string) => {
     if (href === "/home") return pathname === "/home" || pathname === "/"
@@ -22,29 +24,44 @@ export function BottomNav() {
   }
 
   return (
-    <nav className="fixed bottom-0 start-0 end-0 z-50 glass border-t border-border/50">
+    <nav className="fixed bottom-0 left-0 right-0 z-50 bg-card border-t border-border">
       <div className="mx-auto max-w-[430px]">
         <div className="flex items-center justify-around px-2 py-2">
           {navItems.map((item) => {
             const Icon = item.icon
             const active = isActive(item.href)
+            
             return (
               <Link
                 key={item.href}
                 href={item.href}
-                className={`relative flex flex-col items-center gap-1 rounded-2xl px-4 py-2 transition-all duration-300 hover:scale-105 active:scale-95 ${
-                  active
-                    ? "bg-primary/10 text-primary shadow-md"
-                    : "text-muted-foreground hover:text-foreground hover:bg-secondary/80"
-                }`}
+                className="relative flex flex-col items-center gap-1 py-2 px-4"
               >
                 <div className="relative">
-                  <Icon className={`h-5 w-5 transition-transform duration-300 ${active ? "animate-bounce-soft scale-110" : "group-hover:scale-110"}`} />
+                  <Icon 
+                    className={`h-5 w-5 transition-colors ${
+                      active ? "text-[#C1070A]" : "text-muted-foreground"
+                    }`}
+                  />
                   {item.hasLive && (
-                    <span className="absolute -end-1 -top-1 h-2 w-2 rounded-full bg-red-500 animate-pulse-live shadow-lg shadow-red-500/50" />
+                    <span className="absolute -top-0.5 -right-0.5 w-1.5 h-1.5 rounded-full bg-[#C1070A] animate-pulse-live" />
                   )}
                 </div>
-                <span className={`text-[10px] font-medium transition-all duration-300 ${active ? "font-semibold" : ""}`}>{item.label || t(item.labelKey)}</span>
+                
+                <span className={`text-[10px] font-medium transition-colors ${
+                  active ? "text-[#C1070A]" : "text-muted-foreground"
+                }`}>
+                  {item.label || t(item.labelKey)}
+                </span>
+                
+                {/* Active indicator */}
+                {active && (
+                  <motion.div
+                    layoutId="bottom-nav-indicator"
+                    className="absolute -bottom-2 left-1/2 -translate-x-1/2 w-8 h-0.5 bg-[#C1070A] rounded-full"
+                    transition={{ type: "spring", stiffness: 400, damping: 30 }}
+                  />
+                )}
               </Link>
             )
           })}

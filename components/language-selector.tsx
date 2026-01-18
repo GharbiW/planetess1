@@ -9,7 +9,6 @@ export function LanguageSelector() {
   const languages = [
     { code: "ar" as const, label: "العربية", flag: "🇹🇳" },
     { code: "fr" as const, label: "Français", flag: "🇫🇷" },
-    { code: "en" as const, label: "English", flag: "🇬🇧" },
   ]
 
   return (

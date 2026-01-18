@@ -1,181 +1,326 @@
 "use client"
 
-import { useState } from "react"
-import { PageHeader } from "@/components/page-header"
-import { BottomNav } from "@/components/bottom-nav"
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
-import { Button } from "@/components/ui/button"
-import { Badge } from "@/components/ui/badge"
-import { useLanguage } from "@/lib/language-context"
+import { useState, useEffect, useRef } from "react"
 import { useRouter } from "next/navigation"
+import { motion } from "framer-motion"
 import {
   Gamepad2,
-  Users,
   Brain,
-  User,
-  Image,
-  Users2,
-  Target,
   Trophy,
-  Zap,
   Play,
-  Clock
+  ChevronRight,
+  Crown,
+  Medal,
+  X,
+  Waves,
+  ArrowLeft,
+  CircleDot,
+  Dribbble,
+  Target,
+  Volleyball
 } from "lucide-react"
+import { Button } from "@/components/ui/button"
+import { PageHeader } from "@/components/page-header"
+import { BottomNav } from "@/components/bottom-nav"
+import { staggerContainer, staggerItem } from "@/lib/animations"
+
+// Component for script-based games
+function MayaGolfGame({ scriptUrl }: { scriptUrl: string }) {
+  const containerRef = useRef<HTMLDivElement>(null)
+
+  useEffect(() => {
+    if (!containerRef.current) return
+
+    // Clear container
+    containerRef.current.innerHTML = ''
+    
+    // Create wrapper div (htmlgames expects this structure)
+    const wrapper = document.createElement('div')
+    
+    // Create script element with the URL
+    const script = document.createElement('script')
+    script.src = scriptUrl
+    script.async = true
+    script.type = 'text/javascript'
+    
+    // Append script to wrapper
+    wrapper.appendChild(script)
+    
+    // Append wrapper to container
+    containerRef.current.appendChild(wrapper)
+    
+    // Force script execution by cloning and re-inserting
+    // This ensures the script runs even when dynamically inserted
+    const newScript = script.cloneNode(true) as HTMLScriptElement
+    script.remove()
+    wrapper.appendChild(newScript)
+
+    // Cleanup
+    return () => {
+      if (containerRef.current) {
+        containerRef.current.innerHTML = ''
+      }
+    }
+  }, [scriptUrl])
+
+  return <div ref={containerRef} className="w-full h-full" />
+}
+
+// Games list with embeds
+const games = [
+  { 
+    id: "quiz", 
+    title: "Quiz ESS", 
+    description: "Questions hybrides: puzzles, identification de joueurs et matchs", 
+    icon: Brain, 
+    plays: "15K",
+    color: "from-[#C1070A] to-[#951013]",
+    type: "internal",
+    href: "/game-room/quiz"
+  },
+  { 
+    id: "bohasurf", 
+    title: "BohaSurf", 
+    description: "Jeu de surf dans le stade", 
+    icon: Waves, 
+    plays: "8K",
+    color: "from-[#C1070A] to-[#951013]",
+    type: "video",
+    embedUrl: "https://streamable.com/e/up4won"
+  },
+  { 
+    id: "mayagolf", 
+    title: "Maya Golf 2", 
+    description: "Jeu de golf amusant", 
+    icon: Gamepad2, 
+    plays: "12K",
+    color: "from-[#C1070A] to-[#951013]",
+    type: "script",
+    scriptUrl: "https://cdn.htmlgames.com/embed.js?game=MayaGolf2&bgcolor=white"
+  },
+  { 
+    id: "volleyball", 
+    title: "Volleyball", 
+    description: "Jeu de volleyball passionnant", 
+    icon: Volleyball, 
+    plays: "9K",
+    color: "from-[#C1070A] to-[#951013]",
+    type: "youtube",
+    youtubeId: "QXY6etFABsY"
+  },
+  { 
+    id: "tennis", 
+    title: "Tennis", 
+    description: "Match de tennis rapide", 
+    icon: CircleDot, 
+    plays: "7K",
+    color: "from-[#C1070A] to-[#951013]",
+    type: "youtube",
+    youtubeId: "MAISh7ZXwHE"
+  },
+  { 
+    id: "penalty", 
+    title: "Penalty Shooter", 
+    description: "Tirez des penalties comme un pro", 
+    icon: Target, 
+    plays: "18K",
+    color: "from-[#C1070A] to-[#951013]",
+    type: "youtube",
+    youtubeId: "iDkJJ4n7dWQ"
+  },
+  { 
+    id: "basketball", 
+    title: "Basketball", 
+    description: "Marquez des paniers", 
+    icon: Dribbble, 
+    plays: "11K",
+    color: "from-[#C1070A] to-[#951013]",
+    type: "youtube",
+    youtubeId: "D0IojBUPO5w"
+  },
+]
+
+const leaderboard = [
+  { rank: 1, name: "Lotfi B.", points: 12450 },
+  { rank: 2, name: "Sami T.", points: 11230 },
+  { rank: 3, name: "Karim B.", points: 10890 },
+]
 
 export default function GameRoomPage() {
-  const { t } = useLanguage()
   const router = useRouter()
-  const [selectedMode, setSelectedMode] = useState<"single" | "live1v1" | null>(null)
+  const [activeGame, setActiveGame] = useState<typeof games[0] | null>(null)
 
-  if (selectedMode === "single") {
-    router.push("/game-room/single")
-    return null
+  const handlePlayGame = (game: typeof games[0]) => {
+    if (game.type === "internal" && game.href) {
+      router.push(game.href)
+    } else {
+      setActiveGame(game)
+    }
   }
 
-  if (selectedMode === "live1v1") {
-    router.push("/game-room/live")
-    return null
+  const closeGame = () => {
+    setActiveGame(null)
+  }
+
+  // Full screen game player
+  if (activeGame) {
+    return (
+      <div className="fixed inset-0 bg-background flex flex-col z-50">
+        {/* Game Header */}
+        <header className="flex-shrink-0 bg-background/90 backdrop-blur-xl border-b border-border">
+          <div className="flex items-center justify-between p-4">
+            <div className="flex items-center gap-3">
+              <button 
+                onClick={closeGame}
+                className="flex items-center justify-center w-10 h-10 rounded-xl bg-muted text-foreground"
+              >
+                <ArrowLeft className="h-5 w-5" />
+              </button>
+              <div>
+                <h1 className="text-base font-bold text-foreground">{activeGame.title}</h1>
+                <p className="text-[10px] text-muted-foreground">{activeGame.description}</p>
+              </div>
+            </div>
+            <button 
+              onClick={closeGame}
+              className="p-2 rounded-xl bg-muted text-foreground/60"
+            >
+              <X className="h-5 w-5" />
+            </button>
+          </div>
+        </header>
+
+        {/* Game Container - Phone screen size */}
+        <div className="flex-1 w-full max-w-[430px] mx-auto relative overflow-hidden bg-black flex items-center justify-center">
+          {activeGame.type === "script" && activeGame.scriptUrl ? (
+            <div className="w-full h-full bg-white">
+              <MayaGolfGame scriptUrl={activeGame.scriptUrl} />
+            </div>
+          ) : activeGame.type === "youtube" && activeGame.youtubeId ? (
+            <div className="youtube-container">
+              <iframe
+                allowFullScreen
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                frameBorder="0"
+                className="youtube-iframe"
+                src={`https://www.youtube-nocookie.com/embed/${activeGame.youtubeId}?autoplay=1&mute=0&modestbranding=1&rel=0&showinfo=0&iv_load_policy=3&fs=0&controls=1&disablekb=1&playsinline=1&loop=1&playlist=${activeGame.youtubeId}&cc_load_policy=0&origin=${typeof window !== 'undefined' ? window.location.origin : ''}`}
+                loading="eager"
+              />
+            </div>
+          ) : activeGame.embedUrl ? (
+            <iframe
+              seamless="seamless"
+              allowtransparency="true"
+              allowFullScreen
+              frameBorder="0"
+              className="absolute inset-0 w-full h-full border-0"
+              src={activeGame.embedUrl}
+              loading="eager"
+            />
+          ) : null}
+        </div>
+      </div>
+    )
   }
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-background to-secondary/30 pb-24">
-      <PageHeader title="Game Room" subtitle="Jouez et défiez vos amis" />
+    <div className="min-h-screen bg-background pb-24">
+      <PageHeader title="Game Room" showBack />
 
-      <div className="p-4 space-y-6">
-        {/* Hero Section */}
-        <Card className="border-0 shadow-xl bg-gradient-to-br from-primary/10 via-primary/5 to-background">
-          <CardContent className="p-6 text-center">
-            <div className="flex items-center justify-center mb-4">
-              <div className="flex h-20 w-20 items-center justify-center rounded-3xl bg-primary shadow-2xl shadow-primary/25">
-                <Gamepad2 className="h-10 w-10 text-white" />
-              </div>
+      <motion.div 
+        className="p-4 space-y-6"
+        variants={staggerContainer}
+        initial="initial"
+        animate="animate"
+      >
+        {/* Hero */}
+        <motion.div variants={staggerItem}>
+          <div className="premium-card rounded-2xl p-5 text-center bg-gradient-to-br from-[#C1070A]/20 to-transparent border border-[#C1070A]/20">
+            <div className="flex h-14 w-14 mx-auto items-center justify-center rounded-2xl bg-[#C1070A] mb-3 game-icon-container">
+              <Gamepad2 className="h-7 w-7" />
             </div>
-            <h1 className="text-2xl font-bold mb-2">Game Room</h1>
-            <p className="text-muted-foreground">
-              Testez vos connaissances et défiez vos amis dans 6 jeux différents
+            <h2 className="text-lg font-bold text-foreground mb-1">Game Room</h2>
+            <p className="text-xs text-muted-foreground">
+              Jouez et gagnez des points!
             </p>
-          </CardContent>
-        </Card>
+          </div>
+        </motion.div>
 
-        {/* Mode Selection */}
-        <div className="space-y-4">
-          <h2 className="text-lg font-bold px-2">Choisissez un mode</h2>
-          
-          {/* Single Player Mode */}
-          <Card 
-            className="border-0 shadow-md hover:shadow-lg transition-all cursor-pointer group"
-            onClick={() => router.push("/game-room/single")}
-          >
-            <CardContent className="p-6">
-              <div className="flex items-start gap-4">
-                <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-blue-500/10 group-hover:bg-blue-500/20 transition-colors">
-                  <User className="h-7 w-7 text-blue-500" />
-                </div>
-                <div className="flex-1">
-                  <div className="flex items-center gap-2 mb-1">
-                    <h3 className="text-lg font-bold">Mode Solo</h3>
-                    <Badge variant="secondary">Pratique</Badge>
-                  </div>
-                  <p className="text-sm text-muted-foreground mb-3">
-                    Jouez aux 6 jeux à votre rythme. Améliorez vos scores et débloquez de nouveaux défis.
-                  </p>
-                  <Button 
-                    className="w-full rounded-xl"
-                    onClick={(e) => {
-                      e.stopPropagation()
-                      router.push("/game-room/single")
-                    }}
-                  >
-                    <Play className="h-4 w-4 mr-2" />
-                    Commencer
-                  </Button>
-                </div>
-              </div>
-            </CardContent>
-          </Card>
-
-          {/* Live 1v1 Mode */}
-          <Card 
-            className="border-0 shadow-md hover:shadow-lg transition-all cursor-pointer group bg-gradient-to-br from-orange-500/5 to-red-500/5"
-            onClick={() => router.push("/game-room/live")}
-          >
-            <CardContent className="p-6">
-              <div className="flex items-start gap-4">
-                <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-orange-500/10 group-hover:bg-orange-500/20 transition-colors">
-                  <Users className="h-7 w-7 text-orange-500" />
-                </div>
-                <div className="flex-1">
-                  <div className="flex items-center gap-2 mb-1">
-                    <h3 className="text-lg font-bold">Live 1v1</h3>
-                    <Badge variant="default" className="bg-orange-500">
-                      <Zap className="h-3 w-3 mr-1" />
-                      En direct
-                    </Badge>
-                  </div>
-                  <p className="text-sm text-muted-foreground mb-3">
-                    Affrontez un autre joueur en temps réel. Jouez aux 6 jeux à tour de rôle et voyez qui remporte la victoire!
-                  </p>
-                  <Button 
-                    variant="outline"
-                    className="w-full rounded-xl border-orange-500/50 hover:bg-orange-500/10"
-                    onClick={(e) => {
-                      e.stopPropagation()
-                      router.push("/game-room/live")
-                    }}
-                  >
-                    <Users className="h-4 w-4 mr-2" />
-                    Trouver un adversaire
-                  </Button>
-                </div>
-              </div>
-            </CardContent>
-          </Card>
-        </div>
-
-        {/* Game Types Preview */}
-        <div className="space-y-4">
-          <h2 className="text-lg font-bold px-2">Les 6 jeux disponibles</h2>
-          
+        {/* Games Grid */}
+        <motion.div variants={staggerItem}>
+          <h2 className="text-base font-bold text-foreground mb-3">Jeux Disponibles</h2>
           <div className="grid grid-cols-2 gap-3">
-            {[
-              { type: "quiz", icon: Brain, name: "Quiz", color: "bg-purple-500" },
-              { type: "whoPlayer", icon: User, name: "Qui est-ce?", color: "bg-blue-500" },
-              { type: "goalDraw", icon: Target, name: "Dessine le but", color: "bg-green-500" },
-              { type: "puzzle", icon: Image, name: "Puzzle", color: "bg-pink-500" },
-              { type: "lineup", icon: Users2, name: "Composition", color: "bg-amber-500" },
-              { type: "goalScore", icon: Trophy, name: "Marque des buts", color: "bg-red-500" }
-            ].map((game) => {
+            {games.map((game) => {
               const Icon = game.icon
               return (
-                <Card key={game.type} className="border-0 shadow-sm hover:shadow-md transition-all">
-                  <CardContent className="p-4 text-center">
-                    <div className={`flex h-12 w-12 items-center justify-center rounded-xl ${game.color} mx-auto mb-2`}>
-                      <Icon className="h-6 w-6 text-white" />
+                <motion.button
+                  key={game.id}
+                  whileTap={{ scale: 0.98 }}
+                  onClick={() => handlePlayGame(game)}
+                  className="premium-card rounded-2xl p-4 text-left relative overflow-hidden"
+                >
+                  {/* Gradient Background */}
+                  <div className="absolute top-0 right-0 w-24 h-24 bg-[#C1070A] opacity-10 blur-2xl" />
+                  
+                  <div className="relative">
+                    <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#C1070A] mb-3 game-icon-container">
+                      <Icon className="h-6 w-6" />
                     </div>
-                    <p className="text-sm font-semibold">{game.name}</p>
-                  </CardContent>
-                </Card>
+                    <p className="text-sm font-semibold text-foreground">{game.title}</p>
+                    <p className="text-[10px] text-muted-foreground mt-1 line-clamp-1">{game.description}</p>
+                    
+                    <div className="flex items-center justify-between mt-3">
+                      <div className="flex items-center gap-1 text-[10px] text-muted-foreground/70">
+                        <Play className="h-3 w-3" />
+                        <span>{game.plays}</span>
+                      </div>
+                      <div className="flex h-7 w-7 items-center justify-center rounded-lg bg-[#C1070A] game-icon-container">
+                        <Play className="h-3.5 w-3.5 fill-current" />
+                      </div>
+                    </div>
+                  </div>
+                </motion.button>
               )
             })}
           </div>
-        </div>
+        </motion.div>
 
-        {/* Stats Preview */}
-        <Card className="border-0 shadow-md bg-gradient-to-r from-primary/5 to-amber-500/5">
-          <CardContent className="p-4">
-            <div className="flex items-center justify-between">
-              <div>
-                <p className="text-sm text-muted-foreground">Vos meilleurs scores</p>
-                <p className="text-2xl font-bold">À venir</p>
+        {/* Leaderboard */}
+        <motion.div variants={staggerItem}>
+          <div className="flex items-center justify-between mb-3">
+            <h2 className="text-base font-bold text-foreground">Classement</h2>
+            <button className="flex items-center gap-1 text-xs text-muted-foreground">
+              <span>Voir tout</span>
+              <ChevronRight className="h-4 w-4" />
+            </button>
+          </div>
+          <div className="space-y-2">
+            {leaderboard.map((player) => (
+              <div
+                key={player.rank}
+                className={`premium-card rounded-xl p-3 flex items-center gap-3 ${
+                  player.rank === 1 ? "ring-1 ring-[#C1070A]/30" : ""
+                }`}
+              >
+                <div className={`flex h-8 w-8 items-center justify-center rounded-lg ${
+                  player.rank === 1 ? "bg-[#C1070A]" :
+                  player.rank === 2 ? "bg-[#951013]" :
+                  "bg-[#C1070A]/60"
+                }`}>
+                  {player.rank === 1 ? <Crown className="h-4 w-4 text-white" /> :
+                   <Medal className="h-4 w-4 text-white" />}
+                </div>
+                <div className="flex-1">
+                  <p className="text-sm font-semibold text-foreground">{player.name}</p>
+                </div>
+                <p className="text-sm font-bold text-[#C1070A]">{player.points.toLocaleString()}</p>
               </div>
-              <Trophy className="h-8 w-8 text-amber-500" />
-            </div>
-          </CardContent>
-        </Card>
-      </div>
+            ))}
+          </div>
+        </motion.div>
+      </motion.div>
 
       <BottomNav />
     </div>
   )
 }
-

@@ -114,7 +114,7 @@ export default function PlayerProfilePage() {
             </div>
 
             {/* Market Value */}
-            <div className="mt-4 flex items-center justify-between rounded-xl bg-white/10 p-3">
+            <div className="mt-4 flex items-center justify-between rounded-xl bg-muted p-3">
               <div>
                 <p className="text-xs opacity-70">{t("marketValue")}</p>
                 <p className="text-2xl font-bold">{player.marketValue}</p>

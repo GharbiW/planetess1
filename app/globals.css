@@ -4,82 +4,124 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  /* ESS Brand Colors - Light Mode */
-  --background: oklch(0.985 0 0);
-  --foreground: oklch(0.145 0 0);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.145 0 0);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.145 0 0);
-  --primary: oklch(0.505 0.213 25.5); /* ESS Red #c8102e */
-  --primary-foreground: oklch(1 0 0);
-  --secondary: oklch(0.965 0 0);
-  --secondary-foreground: oklch(0.205 0 0);
-  --muted: oklch(0.965 0.005 240);
-  --muted-foreground: oklch(0.455 0.01 240);
-  --accent: oklch(0.965 0.01 25);
-  --accent-foreground: oklch(0.505 0.213 25.5);
-  --destructive: oklch(0.505 0.213 25.5);
-  --destructive-foreground: oklch(1 0 0);
-  --border: oklch(0.915 0 0);
-  --input: oklch(0.915 0 0);
-  --ring: oklch(0.505 0.213 25.5);
-  --radius: 1rem;
-
-  /* Custom ESS tokens */
-  --ess-red: oklch(0.505 0.213 25.5);
-  --ess-red-light: oklch(0.605 0.18 25.5);
-  --ess-gold: oklch(0.75 0.15 85);
-  --live-green: oklch(0.62 0.19 145);
-
-  --chart-1: oklch(0.505 0.213 25.5);
-  --chart-2: oklch(0.62 0.19 145);
-  --chart-3: oklch(0.75 0.15 85);
-  --chart-4: oklch(0.65 0.15 260);
-  --chart-5: oklch(0.55 0.2 35);
-  --sidebar: oklch(0.985 0 0);
-  --sidebar-foreground: oklch(0.145 0 0);
-  --sidebar-primary: oklch(0.205 0 0);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.97 0 0);
-  --sidebar-accent-foreground: oklch(0.205 0 0);
-  --sidebar-border: oklch(0.922 0 0);
-  --sidebar-ring: oklch(0.708 0 0);
+  /* STRICT PALETTE - No other colors allowed */
+  --background: #000000;
+  --foreground: #FFFFFF;
+  --primary: #C1070A;
+  --primary-dark: #951013;
+  --primary-foreground: #FFFFFF;
+  
+  /* Neutrals - Only black/white with opacity */
+  --card: #0A0A0A;
+  --card-foreground: #FFFFFF;
+  --popover: #0A0A0A;
+  --popover-foreground: #FFFFFF;
+  --secondary: #111111;
+  --secondary-foreground: #FFFFFF;
+  --muted: rgba(255, 255, 255, 0.06);
+  --muted-foreground: rgba(255, 255, 255, 0.5);
+  --accent: #111111;
+  --accent-foreground: #FFFFFF;
+  --destructive: #C1070A;
+  --destructive-foreground: #FFFFFF;
+  --border: rgba(255, 255, 255, 0.1);
+  --input: rgba(255, 255, 255, 0.1);
+  --ring: #C1070A;
+  --radius: 0.75rem;
+  
+  /* Surface variants */
+  --surface-elevated: #111111;
+  --surface-overlay: rgba(0, 0, 0, 0.8);
+  
+  /* Chart colors - monochrome + red accent */
+  --chart-1: #C1070A;
+  --chart-2: #951013;
+  --chart-3: rgba(255, 255, 255, 0.8);
+  --chart-4: rgba(255, 255, 255, 0.5);
+  --chart-5: rgba(255, 255, 255, 0.3);
+  
+  /* Sidebar */
+  --sidebar: #0A0A0A;
+  --sidebar-foreground: #FFFFFF;
+  --sidebar-primary: #C1070A;
+  --sidebar-primary-foreground: #FFFFFF;
+  --sidebar-accent: #111111;
+  --sidebar-accent-foreground: #FFFFFF;
+  --sidebar-border: rgba(255, 255, 255, 0.1);
+  --sidebar-ring: #C1070A;
 }
 
+/* Dark mode */
 .dark {
-  --background: oklch(0.145 0 0);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.145 0 0);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.145 0 0);
-  --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.985 0 0);
-  --primary-foreground: oklch(0.205 0 0);
-  --secondary: oklch(0.269 0 0);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.269 0 0);
-  --muted-foreground: oklch(0.708 0 0);
-  --accent: oklch(0.269 0 0);
-  --accent-foreground: oklch(0.985 0 0);
-  --destructive: oklch(0.396 0.141 25.723);
-  --destructive-foreground: oklch(0.637 0.237 25.331);
-  --border: oklch(0.269 0 0);
-  --input: oklch(0.269 0 0);
-  --ring: oklch(0.439 0 0);
-  --chart-1: oklch(0.488 0.243 264.376);
-  --chart-2: oklch(0.696 0.17 162.48);
-  --chart-3: oklch(0.769 0.188 70.08);
-  --chart-4: oklch(0.627 0.265 303.9);
-  --chart-5: oklch(0.645 0.246 16.439);
-  --sidebar: oklch(0.205 0 0);
-  --sidebar-foreground: oklch(0.985 0 0);
-  --sidebar-primary: oklch(0.488 0.243 264.376);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.269 0 0);
-  --sidebar-accent-foreground: oklch(0.985 0 0);
-  --sidebar-border: oklch(0.269 0 0);
-  --sidebar-ring: oklch(0.439 0 0);
+  --background: #000000;
+  --foreground: #FFFFFF;
+  --primary: #C1070A;
+  --primary-dark: #951013;
+  --primary-foreground: #FFFFFF;
+  --card: #0A0A0A;
+  --card-foreground: #FFFFFF;
+  --popover: #0A0A0A;
+  --popover-foreground: #FFFFFF;
+  --secondary: #111111;
+  --secondary-foreground: #FFFFFF;
+  --muted: rgba(255, 255, 255, 0.06);
+  --muted-foreground: rgba(255, 255, 255, 0.5);
+  --accent: #111111;
+  --accent-foreground: #FFFFFF;
+  --destructive: #C1070A;
+  --destructive-foreground: #FFFFFF;
+  --border: rgba(255, 255, 255, 0.1);
+  --input: rgba(255, 255, 255, 0.1);
+  --ring: #C1070A;
+  --surface-elevated: #111111;
+  --surface-overlay: rgba(0, 0, 0, 0.8);
+  --sidebar: #0A0A0A;
+  --sidebar-foreground: #FFFFFF;
+  --sidebar-primary: #C1070A;
+  --sidebar-primary-foreground: #FFFFFF;
+  --sidebar-accent: #111111;
+  --sidebar-accent-foreground: #FFFFFF;
+  --sidebar-border: rgba(255, 255, 255, 0.1);
+  --sidebar-ring: #C1070A;
+}
+
+/* Light mode - Exact Inverse of Dark Mode */
+.light {
+  --background: #FFFFFF;  /* Inverse of #000000 */
+  --foreground: #000000;  /* Inverse of #FFFFFF */
+  --primary: #C1070A;     /* Same - brand color */
+  --primary-dark: #951013; /* Same - brand color */
+  --primary-foreground: #FFFFFF; /* Always white on red */
+  --card: #FFFFFF;        /* Inverse of #0A0A0A (white instead of dark) */
+  --card-foreground: #000000; /* Inverse of #FFFFFF (black instead of white) */
+  --popover: #FFFFFF;
+  --popover-foreground: #000000;
+  --secondary: #F5F5F5;   /* Light grey instead of dark #111111 */
+  --secondary-foreground: #000000; /* Black instead of white */
+  --muted: rgba(0, 0, 0, 0.06); /* Inverse of rgba(255, 255, 255, 0.06) */
+  --muted-foreground: rgba(0, 0, 0, 0.5); /* Inverse of rgba(255, 255, 255, 0.5) */
+  --accent: #F5F5F5;
+  --accent-foreground: #000000;
+  --destructive: #C1070A;
+  --destructive-foreground: #FFFFFF; /* Always white on red */
+  --border: rgba(0, 0, 0, 0.1); /* Inverse of rgba(255, 255, 255, 0.1) */
+  --input: rgba(0, 0, 0, 0.1);
+  --ring: #C1070A;
+  --surface-elevated: #F5F5F5; /* Light grey instead of dark #111111 */
+  --surface-overlay: rgba(255, 255, 255, 0.95);
+  --chart-1: #C1070A;
+  --chart-2: #951013;
+  --chart-3: rgba(0, 0, 0, 0.8); /* Inverse of rgba(255, 255, 255, 0.8) */
+  --chart-4: rgba(0, 0, 0, 0.5);
+  --chart-5: rgba(0, 0, 0, 0.3);
+  --sidebar: #FFFFFF;
+  --sidebar-foreground: #000000;
+  --sidebar-primary: #C1070A;
+  --sidebar-primary-foreground: #FFFFFF;
+  --sidebar-accent: #F5F5F5;
+  --sidebar-accent-foreground: #000000;
+  --sidebar-border: rgba(0, 0, 0, 0.1);
+  --sidebar-ring: #C1070A;
 }
 
 @theme inline {
@@ -136,21 +178,69 @@
   }
 }
 
-/* RTL Support */
+/* ========================================
+   TYPOGRAPHY SCALE
+   ======================================== */
+
+.text-display {
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+.text-headline {
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+}
+
+.text-title {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.text-body {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.text-caption {
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.text-micro {
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  line-height: 1.3;
+}
+
+/* ========================================
+   RTL SUPPORT
+   ======================================== */
+
 [dir="rtl"] .rtl\:rotate-180 {
   transform: rotate(180deg);
 }
 
-/* Animations */
+/* ========================================
+   ANIMATIONS
+   ======================================== */
+
 @keyframes pulse-live {
-  0%,
-  100% {
+  0%, 100% {
     opacity: 1;
     transform: scale(1);
   }
   50% {
     opacity: 0.6;
-    transform: scale(1.1);
+    transform: scale(1.15);
   }
 }
 
@@ -166,7 +256,7 @@
 @keyframes slide-up {
   from {
     opacity: 0;
-    transform: translateY(20px);
+    transform: translateY(16px);
   }
   to {
     opacity: 1;
@@ -186,21 +276,11 @@
 @keyframes scale-in {
   from {
     opacity: 0;
-    transform: scale(0.95);
+    transform: scale(0.96);
   }
   to {
     opacity: 1;
     transform: scale(1);
-  }
-}
-
-@keyframes bounce-soft {
-  0%,
-  100% {
-    transform: translateY(0);
-  }
-  50% {
-    transform: translateY(-4px);
   }
 }
 
@@ -213,87 +293,1166 @@
 }
 
 .animate-slide-up {
-  animation: slide-up 0.4s ease-out forwards;
+  animation: slide-up 0.3s ease-out forwards;
 }
 
 .animate-fade-in {
-  animation: fade-in 0.3s ease-out forwards;
+  animation: fade-in 0.2s ease-out forwards;
 }
 
 .animate-scale-in {
-  animation: scale-in 0.3s ease-out forwards;
-}
-
-.animate-bounce-soft {
-  animation: bounce-soft 2s ease-in-out infinite;
+  animation: scale-in 0.2s ease-out forwards;
 }
 
 /* Staggered animations */
-.stagger-1 {
-  animation-delay: 0.05s;
-}
-.stagger-2 {
-  animation-delay: 0.1s;
-}
-.stagger-3 {
-  animation-delay: 0.15s;
-}
-.stagger-4 {
-  animation-delay: 0.2s;
-}
-.stagger-5 {
-  animation-delay: 0.25s;
-}
-.stagger-6 {
-  animation-delay: 0.3s;
-}
+.stagger-1 { animation-delay: 0.03s; }
+.stagger-2 { animation-delay: 0.06s; }
+.stagger-3 { animation-delay: 0.09s; }
+.stagger-4 { animation-delay: 0.12s; }
+.stagger-5 { animation-delay: 0.15s; }
+.stagger-6 { animation-delay: 0.18s; }
 
-/* Interactive hover effects */
-.interactive-card {
+/* ========================================
+   PREMIUM CARD STYLES
+   ======================================== */
+
+.premium-card {
+  background: var(--card);
+  border: 1px solid var(--border);
   transition: all 0.2s ease;
 }
-.interactive-card:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
-}
-.interactive-card:active {
-  transform: translateY(0);
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+
+.premium-card:hover {
+  border-color: var(--ring);
+  opacity: 0.95;
 }
 
-/* Glass effect */
-.glass {
-  background: rgba(255, 255, 255, 0.85);
+.premium-card:active {
+  transform: scale(0.98);
+}
+
+.premium-card-elevated {
+  background: var(--surface-elevated);
+  border: 1px solid var(--border);
+}
+
+/* Light mode specific premium card shadow */
+.light .premium-card {
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08), 0 1px 2px rgba(0, 0, 0, 0.04);
+  background: var(--card);
+}
+
+.light .premium-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12), 0 2px 4px rgba(0, 0, 0, 0.06);
+}
+
+/* ========================================
+   RED BACKGROUND TEXT FIX - CRITICAL
+   ======================================== */
+/* All elements with red/primary background MUST have white text */
+/* This is enforced via inline styles and component-level fixes */
+
+/* Utility class for red backgrounds */
+.bg-primary-red {
+  background-color: #C1070A !important;
+  color: #FFFFFF !important;
+}
+
+.bg-primary-red *,
+.bg-primary-red svg {
+  color: #FFFFFF !important;
+  stroke: #FFFFFF !important;
+  fill: #FFFFFF !important;
+}
+
+/* Icon colors - dark in light mode, light in dark mode */
+.light .text-foreground {
+  color: var(--foreground);
+}
+
+.dark .text-foreground {
+  color: var(--foreground);
+}
+
+/* Muted text should be visible in both modes */
+.light .text-muted-foreground {
+  color: var(--muted-foreground);
+}
+
+.dark .text-muted-foreground {
+  color: var(--muted-foreground);
+}
+
+/* ========================================
+   INTERACTIVE STATES
+   ======================================== */
+
+.interactive {
+  transition: all 0.15s ease;
+  cursor: pointer;
+}
+
+.interactive:hover {
+  opacity: 0.9;
+}
+
+.interactive:active {
+  transform: scale(0.98);
+  opacity: 0.8;
+}
+
+/* Button hover glow effect */
+.btn-glow:hover {
+  box-shadow: 0 0 20px rgba(193, 7, 10, 0.3);
+}
+
+/* ========================================
+   SURFACE UTILITIES
+   ======================================== */
+
+.surface-base {
+  background: var(--background);
+}
+
+.surface-card {
+  background: var(--card);
+}
+
+.surface-elevated {
+  background: var(--surface-elevated);
+}
+
+.surface-overlay {
+  background: var(--surface-overlay);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
 }
 
-/* Premium gradient */
-.premium-gradient {
-  background: linear-gradient(135deg, var(--ess-red) 0%, var(--ess-red-light) 100%);
-}
+/* ========================================
+   SCROLLBAR
+   ======================================== */
 
-/* Scrollbar */
 ::-webkit-scrollbar {
   width: 4px;
   height: 4px;
 }
+
 ::-webkit-scrollbar-track {
   background: transparent;
 }
+
 ::-webkit-scrollbar-thumb {
-  background: oklch(0.8 0 0);
+  background: var(--muted-foreground);
   border-radius: 4px;
+  opacity: 0.4;
 }
+
 ::-webkit-scrollbar-thumb:hover {
-  background: oklch(0.7 0 0);
+  opacity: 0.6;
+}
+
+.dark::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.dark::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.light::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.15);
+}
+
+.light::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 0, 0, 0.25);
 }
 
 /* Hide scrollbar for horizontal scroll */
 .hide-scrollbar::-webkit-scrollbar {
   display: none;
 }
+
 .hide-scrollbar {
   -ms-overflow-style: none;
   scrollbar-width: none;
+}
+
+/* ========================================
+   PREMIUM BORDERS
+   ======================================== */
+
+.border-subtle {
+  border-color: var(--border);
+}
+
+.border-medium {
+  border-color: var(--border);
+}
+
+.border-strong {
+  border-color: var(--border);
+}
+
+.dark .border-subtle {
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+.dark .border-medium {
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+.dark .border-strong {
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.light .border-subtle {
+  border-color: rgba(0, 0, 0, 0.06);
+}
+
+.light .border-medium {
+  border-color: rgba(0, 0, 0, 0.1);
+}
+
+.light .border-strong {
+  border-color: rgba(0, 0, 0, 0.15);
+}
+
+/* ========================================
+   OPACITY UTILITIES
+   ======================================== */
+
+.opacity-muted {
+  opacity: 0.5;
+}
+
+.opacity-subtle {
+  opacity: 0.3;
+}
+
+/* ========================================
+   LIVE INDICATOR
+   ======================================== */
+
+.live-dot {
+  width: 8px;
+  height: 8px;
+  background: var(--primary);
+  border-radius: 50%;
+  animation: pulse-live 1.5s ease-in-out infinite;
+  box-shadow: 0 0 8px rgba(193, 7, 10, 0.5);
+}
+
+.live-dot-sm {
+  width: 6px;
+  height: 6px;
+}
+
+/* ========================================
+   THEME TRANSITION
+   ======================================== */
+
+html {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+html.light,
+html.dark {
+  color-scheme: light dark;
+}
+
+/* ========================================
+   ICON COLORS - Theme Aware
+   ======================================== */
+
+.dark .icon-adaptive {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.light .icon-adaptive {
+  color: #6B7280;
+}
+
+.dark .icon-adaptive:hover {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.light .icon-adaptive:hover {
+  color: #1A1A1A;
+}
+
+/* Icons on muted backgrounds */
+.dark .icon-on-muted {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.light .icon-on-muted {
+  color: #6B7280;
+}
+
+/* Icons on primary (red) backgrounds - always white */
+.icon-on-primary {
+  color: #FFFFFF !important;
+}
+
+/* ========================================
+   TEXT ON PRIMARY - Always White
+   ======================================== */
+
+.bg-primary,
+.bg-primary-dark,
+[class*="bg-[#C1070A]"],
+[class*="bg-[#951013]"] {
+  color: #FFFFFF !important;
+}
+
+.bg-primary *,
+.bg-primary-dark *,
+[class*="bg-[#C1070A]"] *,
+[class*="bg-[#951013]"] * {
+  color: #FFFFFF !important;
+}
+
+/* ========================================
+   LIGHT MODE SPECIFIC FIXES
+   ======================================== */
+
+.light .premium-card {
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1), 0 1px 2px rgba(0, 0, 0, 0.06);
+  border-color: #E5E7EB;
+}
+
+.light .premium-card:hover {
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1), 0 2px 4px rgba(0, 0, 0, 0.06);
+}
+
+/* Light mode: Change transparent red backgrounds to full red with white text/icons */
+.light [class*="bg-[#C1070A]/20"],
+.light [class*="bg-[#C1070A]/10"] {
+  background-color: #C1070A !important;
+}
+
+.light [class*="bg-[#C1070A]/20"] *,
+.light [class*="bg-[#C1070A]/10"] *,
+.light [class*="bg-[#C1070A]/20"] svg,
+.light [class*="bg-[#C1070A]/10"] svg {
+  color: #FFFFFF !important;
+  stroke: #FFFFFF !important;
+  fill: #FFFFFF !important;
+}
+
+.light [class*="bg-[#C1070A]/20"] [class*="text-[#C1070A]"],
+.light [class*="bg-[#C1070A]/10"] [class*="text-[#C1070A]"] {
+  color: #FFFFFF !important;
+}
+
+/* ========================================
+   LIGHT MODE TEXT FIXES - CRITICAL
+   ======================================== */
+
+/* ========================================
+   LIGHT MODE - COMPREHENSIVE TEXT/ICON FIXES
+   Force all white text/icons on light backgrounds to become black
+   EXCEPT on red backgrounds (which must stay white)
+   ======================================== */
+
+/* ========================================
+   LIGHT MODE - COMPREHENSIVE TEXT/ICON FIXES
+   Force all white text/icons on light backgrounds to become black
+   EXCEPT on red backgrounds (which must stay white)
+   ======================================== */
+
+/* ALL white text - becomes black in light mode unless on red or dark overlays */
+.light .text-white:not([class*="bg-[#C1070A]"]):not([class*="bg-[#951013]"]):not(.bg-primary):not(.bg-primary-dark) {
+  color: #000000 !important;
+}
+
+/* Exception: White text over dark image overlays should stay white */
+/* Target elements positioned absolutely at bottom (over dark gradients on images) */
+.light .news-overlay-text .text-white,
+.light .relative:has(.absolute[class*="from-black"]) .absolute[class*="bottom"] .text-white,
+.light .relative:has([class*="bg-gradient-to-t"][class*="from-black"]) .absolute[class*="bottom"] .text-white,
+.light .relative:has([class*="bg-gradient-to-t"][class*="via-black"]) .absolute[class*="bottom"] .text-white {
+  color: #FFFFFF !important;
+}
+
+/* White text with common opacity levels - becomes visible */
+.light .bg-muted .text-white\/80:not([class*="from-black"] *):not([class*="via-black"] *),
+.light .bg-muted .text-white\/70:not([class*="from-black"] *):not([class*="via-black"] *),
+.light .bg-muted .text-white\/60:not([class*="from-black"] *):not([class*="via-black"] *),
+.light .bg-muted .text-white\/50:not([class*="from-black"] *):not([class*="via-black"] *),
+.light .bg-muted .text-white\/40:not([class*="from-black"] *):not([class*="via-black"] *),
+.light .bg-muted .text-white\/30:not([class*="from-black"] *):not([class*="via-black"] *) {
+  color: #000000 !important;
+}
+
+/* Exception: White text with opacity over dark overlays should stay white */
+.light .news-overlay-text .text-white\/80,
+.light .news-overlay-text .text-white\/70,
+.light .relative:has(.absolute[class*="from-black"]) .absolute[class*="bottom"] .text-white\/80,
+.light .relative:has([class*="bg-gradient-to-t"][class*="from-black"]) .absolute[class*="bottom"] .text-white\/80 {
+  color: rgba(255, 255, 255, 0.8) !important;
+}
+
+/* Muted/grey backgrounds: ALL text must be black */
+.light .bg-muted .text-white {
+  color: #000000 !important;
+}
+
+/* Premium cards: White text becomes black (except over dark overlays) */
+.light .premium-card .text-white:not([class*="bg-[#C1070A]"]):not([class*="bg-[#951013]"]):not(.bg-primary):not([class*="from-black"] *):not([class*="via-black"] *) {
+  color: #000000 !important;
+}
+
+.light .premium-card .text-white\/80:not([class*="from-black"] *):not([class*="via-black"] *),
+.light .premium-card .text-white\/70:not([class*="from-black"] *):not([class*="via-black"] *),
+.light .premium-card .text-white\/60:not([class*="from-black"] *):not([class*="via-black"] *) {
+  color: #000000 !important;
+}
+
+/* Background/card: White text becomes black */
+.light .bg-card .text-white:not([class*="bg-[#C1070A]"]):not([class*="bg-[#951013]"]):not(.bg-primary),
+.light .bg-background .text-white:not([class*="bg-[#C1070A]"]):not([class*="bg-[#951013]"]):not(.bg-primary) {
+  color: #000000 !important;
+}
+
+/* Icons on muted/card/background: Must be black */
+.light .bg-muted svg.text-white:not([class*="bg-[#C1070A]"]):not([class*="bg-[#951013]"]):not(.bg-primary):not(.text-primary) {
+  color: #000000 !important;
+  stroke: #000000 !important;
+}
+
+.light .premium-card svg.text-white:not([class*="bg-[#C1070A]"]):not([class*="bg-[#951013]"]):not(.bg-primary):not(.text-primary) {
+  color: #000000 !important;
+  stroke: #000000 !important;
+}
+
+.light .bg-card svg.text-white:not([class*="bg-[#C1070A]"]):not([class*="bg-[#951013]"]):not(.bg-primary):not(.text-primary) {
+  color: #000000 !important;
+  stroke: #000000 !important;
+}
+
+/* ========================================
+   TABS - LIGHT MODE FIXES
+   ======================================== */
+
+/* Tabs on grey/muted backgrounds: ALWAYS black text in light mode */
+/* Target ALL tabs (not just inactive) on muted backgrounds, except active red ones */
+.light .bg-muted [data-slot="tabs-trigger"]:not([data-state="active"][class*="bg-[#C1070A]"]):not([data-state="active"][class*="bg-[#951013]"]) {
+  color: #000000 !important;
+}
+
+/* Override ANY text color class in inactive tabs on grey backgrounds */
+.light .bg-muted [data-slot="tabs-trigger"]:not([data-state="active"]):not([class*="bg-[#C1070A]"]):not([class*="bg-[#951013]"]) {
+  color: #000000 !important;
+}
+
+/* Override text-muted-foreground in tabs on grey backgrounds */
+.light .bg-muted [data-slot="tabs-trigger"]:not([data-state="active"][class*="bg-[#C1070A]"]):not([data-state="active"][class*="bg-[#951013]"]) .text-muted-foreground,
+.light .bg-muted [data-slot="tabs-trigger"]:not([data-state="active"][class*="bg-[#C1070A]"]):not([data-state="active"][class*="bg-[#951013]"]).text-muted-foreground {
+  color: #000000 !important;
+}
+
+/* Override text-foreground in tabs on grey backgrounds */
+.light .bg-muted [data-slot="tabs-trigger"]:not([data-state="active"][class*="bg-[#C1070A]"]):not([data-state="active"][class*="bg-[#951013]"]) .text-foreground,
+.light .bg-muted [data-slot="tabs-trigger"]:not([data-state="active"][class*="bg-[#C1070A]"]):not([data-state="active"][class*="bg-[#951013]"]).text-foreground {
+  color: #000000 !important;
+}
+
+/* All children elements in inactive tabs on grey backgrounds */
+.light .bg-muted [data-slot="tabs-trigger"]:not([data-state="active"][class*="bg-[#C1070A]"]):not([data-state="active"][class*="bg-[#951013]"]) * {
+  color: #000000 !important;
+}
+
+/* Icons in inactive tabs on grey backgrounds */
+.light .bg-muted [data-slot="tabs-trigger"]:not([data-state="active"][class*="bg-[#C1070A]"]):not([data-state="active"][class*="bg-[#951013]"]) svg {
+  color: #000000 !important;
+  stroke: #000000 !important;
+  fill: #000000 !important;
+}
+
+/* BUTTONS and OTHER ELEMENTS in grey/muted backgrounds: ALWAYS black text in light mode */
+/* This catches buttons, spans, divs, etc. used as tabs */
+.light .bg-muted button:not([class*="bg-[#C1070A]"]):not([class*="bg-[#951013]"]):not(.bg-primary) .text-muted-foreground,
+.light .bg-muted button:not([class*="bg-[#C1070A]"]):not([class*="bg-[#951013]"]):not(.bg-primary).text-muted-foreground {
+  color: #000000 !important;
+}
+
+/* All text in buttons inside muted backgrounds - force black unless on red */
+.light .bg-muted button:not([class*="bg-[#C1070A]"]):not([class*="bg-[#951013]"]):not(.bg-primary):not([data-state="active"][class*="bg-[#C1070A]"]) {
+  color: #000000 !important;
+}
+
+.light .bg-muted button:not([class*="bg-[#C1070A]"]):not([class*="bg-[#951013]"]):not(.bg-primary) * {
+  color: #000000 !important;
+}
+
+.light .bg-muted button:not([class*="bg-[#C1070A]"]):not([class*="bg-[#951013]"]):not(.bg-primary) svg {
+  color: #000000 !important;
+  stroke: #000000 !important;
+}
+
+/* GLOBAL: text-muted-foreground on muted backgrounds becomes black in light mode */
+.light .bg-muted .text-muted-foreground,
+.light .bg-muted button.text-muted-foreground,
+.light .bg-muted [data-slot="tabs-trigger"].text-muted-foreground {
+  color: #000000 !important;
+}
+
+/* GLOBAL: Any element with text-muted-foreground inside bg-muted should be black in light mode */
+.light .bg-muted *:not([class*="bg-[#C1070A]"]):not([class*="bg-[#951013]"]):not(.bg-primary):not([data-state="active"][class*="bg-[#C1070A]"]) .text-muted-foreground,
+.light .bg-muted *:not([class*="bg-[#C1070A]"]):not([class*="bg-[#951013]"]):not(.bg-primary):not([data-state="active"][class*="bg-[#C1070A]"])[class*="text-muted-foreground"] {
+  color: #000000 !important;
+}
+
+/* Active tabs with red background: ALWAYS white text */
+[data-slot="tabs-trigger"][data-state="active"][class*="bg-[#C1070A]"],
+[data-slot="tabs-trigger"][data-state="active"][class*="bg-[#951013]"],
+[data-slot="tabs-trigger"][data-state="active"].bg-primary {
+  color: #FFFFFF !important;
+}
+
+[data-slot="tabs-trigger"][data-state="active"][class*="bg-[#C1070A]"] *,
+[data-slot="tabs-trigger"][data-state="active"][class*="bg-[#951013]"] *,
+[data-slot="tabs-trigger"][data-state="active"].bg-primary * {
+  color: #FFFFFF !important;
+}
+
+[data-slot="tabs-trigger"][data-state="active"][class*="bg-[#C1070A]"] svg,
+[data-slot="tabs-trigger"][data-state="active"][class*="bg-[#951013]"] svg,
+[data-slot="tabs-trigger"][data-state="active"].bg-primary svg {
+  color: #FFFFFF !important;
+  stroke: #FFFFFF !important;
+  fill: #FFFFFF !important;
+}
+
+/* ========================================
+   MENU PAGE - LIGHT MODE MINIMAL FUTURISTIC
+   ======================================== */
+
+/* Background */
+.menu-page-bg {
+  background: var(--card);
+}
+
+.light .menu-page-bg {
+  background: #FFFFFF;
+}
+
+/* Title */
+.menu-title {
+  color: white;
+}
+
+.light .menu-title {
+  color: #1a1a1a;
+}
+
+/* Back button */
+.menu-back-btn {
+  background: var(--muted);
+  color: white;
+}
+
+.light .menu-back-btn {
+  background: #f8f8f8;
+  color: #1a1a1a;
+  border: 1px solid #e8e8e8;
+}
+
+.light .menu-back-btn:hover {
+  background: #f0f0f0;
+}
+
+/* Section labels */
+.menu-section-label {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.light .menu-section-label {
+  color: #888;
+}
+
+/* Chips (inactive sports) */
+.menu-chip {
+  background: var(--muted);
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.light .menu-chip {
+  background: #f8f8f8;
+  color: #333;
+  border: 1px solid #e8e8e8;
+}
+
+.light .menu-chip:hover {
+  background: #f0f0f0;
+  border-color: #C1070A;
+}
+
+/* Cards */
+.menu-card {
+  background: var(--muted);
+}
+
+.light .menu-card {
+  background: #f8f8f8;
+  border: 1px solid #e8e8e8;
+}
+
+.light .menu-card:hover {
+  border-color: #C1070A;
+  background: #fafafa;
+}
+
+/* Card text */
+.menu-card-text {
+  color: var(--foreground);
+}
+
+.light .menu-card-text {
+  color: #1a1a1a;
+}
+
+/* Card label (smaller text) */
+.menu-card-label {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.light .menu-card-label {
+  color: #555;
+}
+
+/* Live dot */
+.menu-live-dot {
+  border: 2px solid var(--card);
+}
+
+.light .menu-live-dot {
+  border-color: #f8f8f8;
+}
+
+/* ========================================
+   MUSEUM PAGE - MODERN FUTURISTIC DESIGN
+   ======================================== */
+
+/* Hero Card */
+.museum-hero-card {
+  background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.light .museum-hero-card {
+  background: linear-gradient(135deg, #ffffff 0%, #f8f8f8 100%);
+  border: 1px solid #e5e5e5;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Hero Title */
+.museum-hero-title {
+  color: #ffffff;
+  letter-spacing: -0.02em;
+}
+
+.light .museum-hero-title {
+  color: #1a1a1a;
+}
+
+/* Hero Subtitle */
+.museum-hero-subtitle {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.light .museum-hero-subtitle {
+  color: #666666;
+}
+
+/* Badge */
+.museum-badge {
+  background: rgba(193, 7, 10, 0.2);
+  color: #ff6b6b;
+}
+
+.light .museum-badge {
+  background: rgba(193, 7, 10, 0.1);
+  color: #C1070A;
+}
+
+/* Stat Value */
+.museum-stat-value {
+  color: #ffffff;
+}
+
+.light .museum-stat-value {
+  color: #C1070A;
+}
+
+/* Stat Label */
+.museum-stat-label {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.light .museum-stat-label {
+  color: #888888;
+}
+
+/* CTA Button */
+.museum-cta-button {
+  background: #C1070A;
+  color: #ffffff;
+}
+
+.museum-cta-button:hover {
+  background: #a10608;
+}
+
+/* Tab Inactive */
+.museum-tab-inactive {
+  background: rgba(255, 255, 255, 0.05);
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.light .museum-tab-inactive {
+  background: #f5f5f5;
+  color: #666666;
+}
+
+/* Era Card */
+.museum-era-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.light .museum-era-card {
+  background: #ffffff;
+  border: 1px solid #e8e8e8;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+/* Primary text */
+.museum-text-primary {
+  color: #ffffff;
+}
+
+.light .museum-text-primary {
+  color: #1a1a1a;
+}
+
+/* Secondary text */
+.museum-text-secondary {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.light .museum-text-secondary {
+  color: #666666;
+}
+
+/* Muted text */
+.museum-text-muted {
+  color: rgba(255, 255, 255, 0.3);
+}
+
+.light .museum-text-muted {
+  color: #999999;
+}
+
+/* Divider */
+.museum-divider {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.light .museum-divider {
+  background: #e8e8e8;
+}
+
+/* Event Border */
+.museum-event-border {
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+.light .museum-event-border {
+  border-color: #f0f0f0;
+}
+
+/* Trophy Card */
+.museum-trophy-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.light .museum-trophy-card {
+  background: #ffffff;
+  border: 1px solid #e8e8e8;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+/* Highlight Card */
+.museum-highlight-card {
+  background: rgba(193, 7, 10, 0.1);
+  border: 1px solid rgba(193, 7, 10, 0.2);
+}
+
+.light .museum-highlight-card {
+  background: rgba(193, 7, 10, 0.05);
+  border: 1px solid rgba(193, 7, 10, 0.15);
+}
+
+/* Legend Card */
+.museum-legend-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.light .museum-legend-card {
+  background: #ffffff;
+  border: 1px solid #e8e8e8;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+/* Guide Card */
+.museum-guide-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.light .museum-guide-card {
+  background: #ffffff;
+  border: 1px solid #e8e8e8;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+/* Modal */
+.museum-modal {
+  background: #1a1a1a;
+}
+
+.light .museum-modal {
+  background: #ffffff;
+}
+
+/* Modal Card */
+.museum-modal-card {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.light .museum-modal-card {
+  background: #f8f8f8;
+}
+
+/* Modal Stat */
+.museum-modal-stat {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.light .museum-modal-stat {
+  background: #f0f0f0;
+}
+
+/* Close Button */
+.museum-close-btn {
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+}
+
+.light .museum-close-btn {
+  background: #f0f0f0;
+  color: #1a1a1a;
+}
+
+/* Force white text on red backgrounds - NEVER override */
+.museum-red-bg-text,
+.museum-red-bg-text * {
+  color: #ffffff !important;
+}
+
+.light .museum-red-bg-text,
+.light .museum-red-bg-text * {
+  color: #ffffff !important;
+}
+
+/* Game Room Icons - Force white on red */
+.game-icon-container,
+.game-icon-container * {
+  color: #ffffff !important;
+}
+
+.light .game-icon-container,
+.light .game-icon-container * {
+  color: #ffffff !important;
+}
+
+/* Stadium Red Icons - Force white on red */
+.stadium-red-icon,
+.stadium-red-icon * {
+  color: #ffffff !important;
+}
+
+.light .stadium-red-icon,
+.light .stadium-red-icon * {
+  color: #ffffff !important;
+}
+
+/* Menu Red Icons - Force white on red */
+.menu-red-icon,
+.menu-red-icon * {
+  color: #ffffff !important;
+}
+
+.light .menu-red-icon,
+.light .menu-red-icon * {
+  color: #ffffff !important;
+}
+
+/* ========================================
+   VIRAGE PAGE - ULTRAS & CHANTS
+   ======================================== */
+
+/* Hero */
+.virage-hero {
+  background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.light .virage-hero {
+  background: linear-gradient(135deg, #ffffff 0%, #f8f8f8 100%);
+  border: 1px solid #e5e5e5;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.virage-hero-title {
+  color: #ffffff;
+}
+
+.light .virage-hero-title {
+  color: #1a1a1a;
+}
+
+.virage-hero-subtitle {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.light .virage-hero-subtitle {
+  color: #666666;
+}
+
+.virage-hero-text {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.light .virage-hero-text {
+  color: #666666;
+}
+
+.virage-stat-icon {
+  color: #C1070A;
+}
+
+.virage-stat-text {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.light .virage-stat-text {
+  color: #666666;
+}
+
+/* Icons on red background */
+.virage-icon,
+.virage-icon * {
+  color: #ffffff !important;
+}
+
+.light .virage-icon,
+.light .virage-icon * {
+  color: #ffffff !important;
+}
+
+/* Group badge on red */
+.virage-group-badge,
+.virage-group-badge * {
+  color: #ffffff !important;
+}
+
+.light .virage-group-badge,
+.light .virage-group-badge * {
+  color: #ffffff !important;
+}
+
+/* Section Title */
+.virage-section-title {
+  color: #ffffff;
+}
+
+.light .virage-section-title {
+  color: #1a1a1a;
+}
+
+/* Group Cards */
+.virage-group-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.light .virage-group-card {
+  background: #ffffff;
+  border: 1px solid #e8e8e8;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.virage-group-active {
+  background: #C1070A !important;
+  border-color: #C1070A !important;
+}
+
+.virage-card-title {
+  color: #ffffff;
+}
+
+.light .virage-card-title {
+  color: #1a1a1a;
+}
+
+.virage-card-subtitle {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.light .virage-card-subtitle {
+  color: #888888;
+}
+
+/* Track Cards */
+.virage-track-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.light .virage-track-card {
+  background: #ffffff;
+  border: 1px solid #e8e8e8;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.virage-play-btn {
+  background: rgba(193, 7, 10, 0.2);
+  color: #C1070A;
+}
+
+.light .virage-play-btn {
+  background: rgba(193, 7, 10, 0.1);
+  color: #C1070A;
+}
+
+.virage-action-btn {
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.light .virage-action-btn {
+  color: #888888;
+}
+
+/* Info Card */
+.virage-info-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.light .virage-info-card {
+  background: #ffffff;
+  border: 1px solid #e8e8e8;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+}
+
+.virage-info-text {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.light .virage-info-text {
+  color: #666666;
+}
+
+.virage-mini-stat {
+  background: rgba(193, 7, 10, 0.1);
+}
+
+.light .virage-mini-stat {
+  background: rgba(193, 7, 10, 0.05);
+}
+
+/* YouTube Container - Phone screen size, hide all YouTube UI */
+.youtube-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  max-width: 430px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #000;
+  overflow: hidden;
+}
+
+.youtube-iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  /* Scale up to crop out YouTube UI */
+  transform: scale(1.2);
+  transform-origin: center center;
+}
+
+/* Top overlay - hide YouTube header */
+.youtube-container::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 80px;
+  background: #000;
+  pointer-events: none;
+  z-index: 20;
+}
+
+/* Bottom overlay - hide YouTube controls */
+.youtube-container::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 70px;
+  background: #000;
+  pointer-events: none;
+  z-index: 20;
+}
+
+/* Streamable Video Container - Hide branding */
+.streamable-video-container {
+  position: relative;
+  overflow: hidden;
+  border-radius: 1rem;
+  background: #000;
+}
+
+/* Top overlay - hide Streamable header/logo */
+.streamable-overlay-top {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 50px;
+  background: linear-gradient(to bottom, #000 60%, transparent);
+  pointer-events: none;
+  z-index: 20;
+}
+
+/* Bottom overlay - hide Streamable controls/logo */
+.streamable-overlay-bottom {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 50px;
+  background: linear-gradient(to top, #000 60%, transparent);
+  pointer-events: none;
+  z-index: 20;
 }

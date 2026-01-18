@@ -2,6 +2,7 @@
 
 import { useState } from "react"
 import { useSearchParams } from "next/navigation"
+import Image from "next/image"
 import { Card } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
 import { BottomNav } from "@/components/bottom-nav"
@@ -347,7 +348,7 @@ export default function MatchesCenterPage() {
               onClick={() => setActiveSport(sport as SportSection)}
               className={`flex items-center gap-2 rounded-2xl px-4 py-2.5 transition-all duration-300 whitespace-nowrap ${
                 isActive
-                  ? `${sportColors[sport as SportSection]} text-white shadow-lg`
+                  ? `${sportColors[sport as SportSection]} text-foreground shadow-lg`
                   : "bg-secondary/80 text-foreground hover:bg-secondary"
               }`}
             >
@@ -365,7 +366,7 @@ export default function MatchesCenterPage() {
             key={tab}
             onClick={() => setActiveTab(tab)}
             className={`flex-1 rounded-xl py-2.5 text-xs font-semibold transition-all ${
-              activeTab === tab ? "bg-white shadow-sm" : "hover:bg-white/50"
+              activeTab === tab ? "bg-white shadow-sm" : "hover:bg-muted0"
             }`}
           >
             {t(tab)}
@@ -394,7 +395,7 @@ export default function MatchesCenterPage() {
                       >
                         {match.home === "ESS" ? (
                           <Star
-                            className={`h-6 w-6 ${match.home === "ESS" ? "text-white fill-white" : "text-muted-foreground"}`}
+                            className={`h-6 w-6 ${match.home === "ESS" ? "text-foreground fill-white" : "text-muted-foreground"}`}
                           />
                         ) : (
                           <span className="text-sm font-bold">{match.home}</span>
@@ -416,7 +417,7 @@ export default function MatchesCenterPage() {
                       >
                         {match.away === "ESS" ? (
                           <Star
-                            className={`h-6 w-6 ${match.away === "ESS" ? "text-white fill-white" : "text-muted-foreground"}`}
+                            className={`h-6 w-6 ${match.away === "ESS" ? "text-foreground fill-white" : "text-muted-foreground"}`}
                           />
                         ) : (
                           <span className="text-sm font-bold">{match.away}</span>
@@ -469,12 +470,17 @@ export default function MatchesCenterPage() {
                     <div className="flex items-center justify-between">
                       <div className="flex flex-col items-center gap-2 flex-1">
                         <div
-                          className={`flex h-12 w-12 items-center justify-center rounded-xl ${match.home === "ESS" ? sportColors[activeSport] : "bg-secondary"}`}
+                          className={`relative h-12 w-12 rounded-xl overflow-hidden ${match.home === "ESS" ? "bg-white" : "bg-secondary"}`}
                         >
                           {match.home === "ESS" ? (
-                            <Star className="h-6 w-6 text-white fill-white" />
+                            <Image 
+                              src="https://upload.wikimedia.org/wikipedia/fr/thumb/5/52/Blason_%C3%A9toile_du_sahel.svg/1280px-Blason_%C3%A9toile_du_sahel.svg.png"
+                              alt="ESS Logo"
+                              fill
+                              className="object-contain p-1.5"
+                            />
                           ) : (
-                            <span className="text-sm font-bold">{match.home}</span>
+                            <span className="absolute inset-0 flex items-center justify-center text-sm font-bold">{match.home}</span>
                           )}
                         </div>
                         <span className="text-xs font-semibold">{match.home}</span>
@@ -488,12 +494,17 @@ export default function MatchesCenterPage() {
 
                       <div className="flex flex-col items-center gap-2 flex-1">
                         <div
-                          className={`flex h-12 w-12 items-center justify-center rounded-xl ${match.away === "ESS" ? sportColors[activeSport] : "bg-secondary"}`}
+                          className={`relative h-12 w-12 rounded-xl overflow-hidden ${match.away === "ESS" ? "bg-white" : "bg-secondary"}`}
                         >
                           {match.away === "ESS" ? (
-                            <Star className="h-6 w-6 text-white fill-white" />
+                            <Image 
+                              src="https://upload.wikimedia.org/wikipedia/fr/thumb/5/52/Blason_%C3%A9toile_du_sahel.svg/1280px-Blason_%C3%A9toile_du_sahel.svg.png"
+                              alt="ESS Logo"
+                              fill
+                              className="object-contain p-1.5"
+                            />
                           ) : (
-                            <span className="text-sm font-bold">{match.away}</span>
+                            <span className="absolute inset-0 flex items-center justify-center text-sm font-bold">{match.away}</span>
                           )}
                         </div>
                         <span className="text-xs font-semibold">{match.away}</span>

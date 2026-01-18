@@ -45,12 +45,12 @@ export function PlayerCard({ player, voteCount, rank, percentage, showRanking = 
           )}
           
           <div className="absolute bottom-4 left-4 right-4">
-            <h3 className="text-xl font-bold text-white mb-1">{player.name}</h3>
+            <h3 className="text-xl font-bold text-foreground mb-1">{player.name}</h3>
             <Badge variant="secondary" className="mb-2">
               {positionLabels[player.position]}
             </Badge>
             {voteCount !== undefined && (
-              <div className="flex items-center gap-2 text-white text-sm mt-2">
+              <div className="flex items-center gap-2 text-foreground text-sm mt-2">
                 <Trophy className="h-4 w-4" />
                 <span className="font-semibold">{voteCount.toLocaleString()} vote{voteCount > 1 ? 's' : ''}</span>
                 {percentage !== undefined && (

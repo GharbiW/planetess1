@@ -146,7 +146,7 @@ export function PostForm({ currentProfile, onPostCreated }: PostFormProps) {
                   <button
                     type="button"
                     onClick={() => removeImage(index)}
-                    className="absolute top-2 right-2 opacity-0 group-hover:opacity-100 bg-red-500 text-white rounded-full p-1 transition-opacity"
+                    className="absolute top-2 right-2 opacity-0 group-hover:opacity-100 bg-red-500 text-foreground rounded-full p-1 transition-opacity"
                   >
                     ×
                   </button>

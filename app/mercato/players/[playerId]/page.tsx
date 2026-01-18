@@ -159,7 +159,7 @@ export default function PlayerProfilePage() {
               <Badge className="mb-2 bg-white/90 text-foreground border-0">
                 {positionLabels[player.position]}
               </Badge>
-              <h2 className="text-2xl font-bold text-white mb-1">{player.name}</h2>
+              <h2 className="text-2xl font-bold text-foreground mb-1">{player.name}</h2>
               <div className="flex items-center gap-2 text-white/90 text-sm">
                 <MapPin className="h-4 w-4" />
                 <span>{player.club}</span>

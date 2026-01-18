@@ -70,7 +70,7 @@ export default function ExhibitPage({ params }: { params: { exhibitId: string } 
             <Badge className="mb-2 bg-white/90 text-foreground border-0">
               {exhibit.year}
             </Badge>
-            <h1 className="text-2xl font-bold text-white mb-2">{exhibit.title}</h1>
+            <h1 className="text-2xl font-bold text-foreground mb-2">{exhibit.title}</h1>
             <p className="text-white/90 text-sm">{exhibit.shortDesc}</p>
           </div>
         </div>

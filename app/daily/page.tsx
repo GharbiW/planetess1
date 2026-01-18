@@ -121,7 +121,7 @@ export default function DailyPage() {
           <div className="px-4 space-y-4">
             <Card className="p-6 border-0 shadow-lg">
               <div className="flex items-center justify-between mb-4">
-                <Badge className={`${getDifficultyColor(challenge.difficulty)} text-white border-0`}>
+                <Badge className={`${getDifficultyColor(challenge.difficulty)} text-foreground border-0`}>
                   {challenge.difficulty === 'easy' && 'Facile'}
                   {challenge.difficulty === 'medium' && 'Moyen'}
                   {challenge.difficulty === 'hard' && 'Difficile'}

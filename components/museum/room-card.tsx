@@ -27,7 +27,7 @@ export function RoomCard({ room, exhibitCount, onClick }: RoomCardProps) {
           <Badge variant="secondary" className="mb-2">
             {exhibitCount} {exhibitCount === 1 ? 'œuvre' : 'œuvres'}
           </Badge>
-          <h3 className="text-lg font-bold text-white line-clamp-2">{room.title}</h3>
+          <h3 className="text-lg font-bold text-foreground line-clamp-2">{room.title}</h3>
         </div>
       </div>
       

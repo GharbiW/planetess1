@@ -3,6 +3,7 @@ import type { Metadata, Viewport } from "next"
 import { Geist, Geist_Mono } from "next/font/google"
 import { Analytics } from "@vercel/analytics/next"
 import { LanguageProvider } from "@/lib/language-context"
+import { ThemeProvider } from "@/lib/theme-context"
 import { Toaster } from "@/components/ui/toaster"
 import "./globals.css"
 
@@ -29,12 +30,14 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="ar" dir="rtl" suppressHydrationWarning>
+    <html lang="ar" dir="rtl" suppressHydrationWarning className="light">
       <body className="font-sans">
-        <LanguageProvider>
-          <div className="relative min-h-screen bg-background">{children}</div>
-        </LanguageProvider>
-        <Toaster />
+        <ThemeProvider>
+          <LanguageProvider>
+            <div id="app-container" className="relative min-h-screen bg-background overflow-hidden">{children}</div>
+          </LanguageProvider>
+          <Toaster />
+        </ThemeProvider>
         <Analytics />
       </body>
     </html>

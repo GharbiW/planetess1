@@ -2,7 +2,7 @@
 
 import { createContext, useContext, useState, useEffect, type ReactNode } from "react"
 
-type Language = "ar" | "fr" | "en"
+type Language = "ar" | "fr"
 type Direction = "rtl" | "ltr"
 
 interface LanguageContextType {
@@ -18,11 +18,15 @@ const translations: Record<Language, Record<string, string>> = {
     home: "الرئيسية",
     live: "مباشر",
     matches: "المباريات",
-    goToStadium: "الذهاب للملعب",
+    goToStadium: "تنقّل",
     media: "الوسائط",
     community: "المجتمع",
     club: "النادي",
+    news: "الأخبار",
     shop: "المتجر",
+    reels: "الريلز",
+    rooms: "الغرف الصوتية",
+    stories: "القصص",
     profile: "الملف الشخصي",
     assistant: "المساعد",
     stadium: "الملعب",
@@ -199,6 +203,18 @@ const translations: Record<Language, Record<string, string>> = {
     attendance: "الحضور",
     scorer: "الهداف",
 
+    // Match Details
+    details: "التفاصيل",
+    lineups: "التشكيلة",
+    stats: "الإحصائيات",
+    matchEvents: "أحداث المباراة",
+    possession: "الاستحواذ",
+    totalShots: "إجمالي التسديدات",
+    shotsOnTarget: "تسديدات على المرمى",
+    corners: "الركنيات",
+    fouls: "الأخطاء",
+    offsides: "التسلل",
+
     // Dashboard
     quickAccess: "وصول سريع",
     allTools: "جميع الأدوات",
@@ -209,11 +225,15 @@ const translations: Record<Language, Record<string, string>> = {
     home: "Accueil",
     live: "En Direct",
     matches: "Matchs",
-    goToStadium: "Aller au Stade",
+    goToStadium: "Déplaci",
     media: "Médias",
     community: "Communauté",
     club: "Club",
+    news: "Actualités",
     shop: "Boutique",
+    reels: "Reels",
+    rooms: "Salles Audio",
+    stories: "Stories",
     profile: "Profil",
     assistant: "Assistant",
     stadium: "Stade",
@@ -390,201 +410,22 @@ const translations: Record<Language, Record<string, string>> = {
     attendance: "Affluence",
     scorer: "Buteur",
 
+    // Match Details
+    details: "Détails",
+    lineups: "Compositions",
+    stats: "Statistiques",
+    matchEvents: "Événements",
+    possession: "Possession",
+    totalShots: "Tirs totaux",
+    shotsOnTarget: "Tirs cadrés",
+    corners: "Corners",
+    fouls: "Fautes",
+    offsides: "Hors-jeu",
+
     // Dashboard
     quickAccess: "Accès rapide",
     allTools: "Tous les outils",
     sportsSection: "Sections sportives",
-  },
-  en: {
-    // Navigation
-    home: "Home",
-    live: "Live",
-    matches: "Matches",
-    goToStadium: "Go to Stadium",
-    media: "Media",
-    community: "Community",
-    club: "Club",
-    shop: "Shop",
-    profile: "Profile",
-    assistant: "Assistant",
-    stadium: "Stadium",
-    subscription: "Subscribe",
-    menu: "Menu",
-
-    // Common
-    back: "Back",
-    watchNow: "Watch Now",
-    liveNow: "Live Now",
-    subscribe: "Subscribe",
-    premium: "Premium",
-    free: "Free",
-    new: "New",
-    viewAll: "View All",
-
-    // Home
-    welcomeBack: "Welcome Back",
-    nextMatch: "Next Match",
-    kickoffIn: "Kickoff in",
-    fansOnline: "fans online",
-    liveStreams: "live streams",
-
-    // Club
-    etoileDuSahel: "Étoile du Sahel",
-    officialApp: "Official App",
-    since1925: "Since 1925",
-
-    // Features
-    exclusiveContent: "Exclusive Content",
-    behindTheScenes: "Behind the Scenes",
-    podcast: "Podcast",
-    fanCommunity: "Fan Community",
-    matchCenter: "Match Center",
-    clubHistory: "Club History",
-    shopTickets: "Shop & Tickets",
-    mercatoVote: "Mercato Vote",
-    gameRoom: "Game Room",
-    aiAssistant: "AI Assistant",
-    stadiumMode: "Stadium Mode",
-    museum: "Virtual Museum",
-
-    // Stats
-    leaguePosition: "Position",
-    goalsScored: "Goals",
-    lastGames: "Last 3 Games",
-
-    // Subscription
-    unlockEverything: "Unlock Everything",
-    getExclusiveAccess: "Get exclusive access to all content",
-
-    // Language
-    language: "Language",
-    arabic: "العربية",
-    french: "Français",
-    english: "English",
-
-    // Daily Challenges
-    dailyChallenges: "Daily Challenges",
-    challenges: "Challenges",
-    leaderboard: "Leaderboard",
-    groupChat: "Group Chat",
-    historyQuiz: "History Quiz",
-    quizDescription: "Answer today's question about club history",
-    matchPrediction: "Match Prediction",
-    predictionDescription: "Predict the next match result",
-    formationGame: "Formation Game",
-    formationDescription: "Rebuild the legendary formation",
-    fanPoints: "Fan Points",
-    dailyStreak: "Daily streak",
-    days: "days",
-    todayProgress: "Today's progress",
-    completed: "completed",
-    completeAllBonus: "Complete all challenges for bonus rewards!",
-    points: "pts",
-    todayQuiz: "Today's Quiz",
-    quizQuestion1: "In which year did ESS win their first CAF Champions League?",
-    quizOption1: "2005",
-    quizOption2: "2007",
-    quizOption3: "2010",
-    quizOption4: "2015",
-    submitAnswer: "Submit Answer",
-    correct: "Correct!",
-    incorrect: "Incorrect! The answer was 2007",
-    whoWins: "Who will win?",
-    draw: "Draw",
-    confirmPrediction: "Confirm Prediction",
-    formationInstructions: "Tap positions to select the best formation",
-    submitFormation: "Submit Formation",
-    topFans: "Top Fans",
-    dayStreak: "day streak",
-    yourStats: "Your Stats",
-    quizzesWon: "Quizzes won",
-    accuracy: "Accuracy",
-    challengeChat: "Challenge Chat",
-    online: "online",
-    chatMsg1: "Who knows today's quiz answer? 🤔",
-    chatMsg2: "2007 for sure! Legendary year",
-    chatMsg3: "ESS will win today 💪",
-    newQuizAvailable: "New quiz available!",
-    typeMessage: "Type a message...",
-    done: "Done",
-    you: "You",
-
-    // Sports sections
-    football: "Football",
-    handball: "Handball",
-    basketball: "Basketball",
-    volleyball: "Volleyball",
-
-    // Players & Staff
-    players: "Players",
-    staff: "Staff",
-    squad: "Squad",
-    seasonSelect: "Select season",
-    playerProfile: "Player profile",
-    staffProfile: "Staff profile",
-    position: "Position",
-    nationality: "Nationality",
-    age: "Age",
-    height: "Height",
-    weight: "Weight",
-    marketValue: "Market value",
-    contractUntil: "Contract until",
-    statistics: "Statistics",
-    appearances: "Appearances",
-    goals: "Goals",
-    assists: "Assists",
-    minutesPlayed: "Minutes played",
-    yellowCards: "Yellow cards",
-    redCards: "Red cards",
-    cleanSheets: "Clean sheets",
-    saves: "Saves",
-    passAccuracy: "Pass accuracy",
-    tackles: "Tackles",
-    interceptions: "Interceptions",
-    goalkeeper: "Goalkeeper",
-    defender: "Defender",
-    midfielder: "Midfielder",
-    forward: "Forward",
-    headCoach: "Head Coach",
-    assistantCoach: "Assistant Coach",
-    goalkeeperCoach: "Goalkeeper Coach",
-    fitnessCoach: "Fitness Coach",
-    years: "years",
-
-    // Matches
-    matchHistory: "Match History",
-    calendar: "Calendar",
-    standings: "Standings",
-    upcoming: "Upcoming",
-    results: "Results",
-    allMatches: "All Matches",
-    league: "League",
-    cup: "Cup",
-    continental: "Continental",
-    friendly: "Friendly",
-    win: "Win",
-    loss: "Loss",
-    played: "P",
-    won: "W",
-    drawn: "D",
-    lost: "L",
-    goalsFor: "GF",
-    goalsAgainst: "GA",
-    goalDifference: "GD",
-    pts: "Pts",
-    form: "Form",
-    vs: "vs",
-    ft: "Full Time",
-    ht: "Half Time",
-    venue: "Venue",
-    referee: "Referee",
-    attendance: "Attendance",
-    scorer: "Scorer",
-
-    // Dashboard
-    quickAccess: "Quick Access",
-    allTools: "All Tools",
-    sportsSection: "Sports Sections",
   },
 }
 
@@ -608,7 +449,7 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     const saved = localStorage.getItem("ess-language") as Language
-    if (saved && translations[saved]) {
+    if (saved && (saved === "ar" || saved === "fr") && translations[saved]) {
       setLanguageState(saved)
     }
   }, [])

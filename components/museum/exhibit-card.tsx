@@ -32,7 +32,7 @@ export function ExhibitCard({ exhibit, variant = 'full', showTrivia = false }: E
             {exhibit.year}
           </Badge>
           {isCompact && (
-            <h3 className="text-sm font-bold text-white line-clamp-2">{exhibit.title}</h3>
+            <h3 className="text-sm font-bold text-foreground line-clamp-2">{exhibit.title}</h3>
           )}
         </div>
       </div>
