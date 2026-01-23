@@ -21,6 +21,9 @@ import {
   Calendar,
   ArrowLeft,
   Music2,
+  Gavel,
+  HeartHandshake,
+  Handshake,
 } from "lucide-react"
 import { useLanguage } from "@/lib/language-context"
 
@@ -40,6 +43,9 @@ const tools = [
   { href: "/community", icon: Users, labelKey: "community" },
   { href: "/virage", icon: Music2, label: "Virage" },
   { href: "/game-room", icon: Gamepad2, labelKey: "gameRoom", badge: "NEW" },
+  { href: "/auctions", icon: Gavel, label: "Enchères", badge: "NEW" },
+  { href: "/donations", icon: HeartHandshake, label: "Donations", badge: "NEW" },
+  { href: "/associations", icon: Handshake, label: "Associations", badge: "NEW" },
   { href: "/museum", icon: Landmark, labelKey: "museum" },
   { href: "/go-stadium", icon: Car, labelKey: "goToStadium" },
   { href: "/shop", icon: ShoppingBag, labelKey: "shop" },

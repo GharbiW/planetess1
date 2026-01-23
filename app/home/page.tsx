@@ -35,6 +35,7 @@ import { BottomNav } from "@/components/bottom-nav"
 import { useLanguage } from "@/lib/language-context"
 import { ThemeToggle } from "@/components/theme-toggle"
 import { MenuDrawer } from "@/components/menu-drawer"
+import { LanguageSelector } from "@/components/language-selector"
 import { 
   staggerContainer, 
   staggerItem, 
@@ -93,6 +94,7 @@ export default function HomePage() {
             </div>
           </div>
           <div className="flex items-center gap-2">
+            <LanguageSelector />
             <ThemeToggle />
             <MenuDrawer />
           </div>

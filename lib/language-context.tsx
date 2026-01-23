@@ -432,7 +432,7 @@ const translations: Record<Language, Record<string, string>> = {
 const LanguageContext = createContext<LanguageContextType | undefined>(undefined)
 
 export function LanguageProvider({ children }: { children: ReactNode }) {
-  const [language, setLanguageState] = useState<Language>("ar")
+  const [language, setLanguageState] = useState<Language>("fr")
 
   const direction: Direction = language === "ar" ? "rtl" : "ltr"
 
