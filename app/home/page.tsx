@@ -28,13 +28,15 @@ import {
   Eye,
   Video,
   Mic,
-  Film
+  Film,
+  Gavel,
+  Music2
 } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { BottomNav } from "@/components/bottom-nav"
 import { useLanguage } from "@/lib/language-context"
 import { ThemeToggle } from "@/components/theme-toggle"
-import { MenuDrawer } from "@/components/menu-drawer"
+import { PremiumBurgerMenu } from "@/components/premium/burger-menu"
 import { LanguageSelector } from "@/components/language-selector"
 import { 
   staggerContainer, 
@@ -66,12 +68,12 @@ export default function HomePage() {
   }, [])
 
   const quickAccessItems = [
-    { icon: Radio, label: "TV", href: "/tv", hasLive: true },
-    { icon: Trophy, label: "Club", href: "/club" },
-    { icon: Users, label: "Community", href: "/community" },
-    { icon: Landmark, label: "Museum", href: "/museum" },
-    { icon: Gamepad2, label: "Games", href: "/game-room", badge: "NEW" },
-    { icon: Car, label: "Go Stadium", href: "/go-stadium" },
+    { icon: Gamepad2, label: "Game Room", href: "/game-room" },
+    { icon: Gavel, label: "Enchères", href: "/auctions" },
+    { icon: Music2, label: "Virage", href: "/virage" },
+    { icon: Car, label: "Déplaci", href: "/go-stadium" },
+    { icon: MapPin, label: "Stade", href: "/stadium" },
+    { icon: Landmark, label: "Musée Virtuel", href: "/museum" },
   ]
 
   return (
@@ -96,7 +98,7 @@ export default function HomePage() {
           <div className="flex items-center gap-2">
             <LanguageSelector />
             <ThemeToggle />
-            <MenuDrawer />
+            <PremiumBurgerMenu />
           </div>
         </div>
       </header>

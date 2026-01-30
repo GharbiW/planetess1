@@ -5,7 +5,7 @@ import Link from "next/link"
 import { ArrowLeft, ArrowRight, Bell } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { useLanguage } from "@/lib/language-context"
-import { MenuDrawer } from "@/components/menu-drawer"
+import { PremiumBurgerMenu } from "@/components/premium/burger-menu"
 import { ThemeToggle } from "@/components/theme-toggle"
 
 interface PageHeaderProps {
@@ -80,7 +80,7 @@ export function PageHeader({
             </Button>
           )}
           {rightAction}
-          {showMenu && <MenuDrawer />}
+          {showMenu && <PremiumBurgerMenu />}
         </div>
       </div>
     </header>

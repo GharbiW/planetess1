@@ -130,7 +130,6 @@ const palmares = {
 // Legends data
 const legends = [
   { name: "Habib Mougou", role: "Attaquant", stat: "421 matchs, 156 buts", era: "1942-1961", highlight: "Recordman absolu" },
-  { name: "Tarak Dhiab", role: "Attaquant", stat: "Ballon d'Or Tunisien", era: "1970-1985", highlight: "Génie du football" },
   { name: "Othman Jenayah", role: "Attaquant", stat: "Président d'honneur", era: "1965-1978", highlight: "Meilleur joueur 1970" },
   { name: "Abdelmajid Chetali", role: "Milieu/Coach", stat: "3 titres coach", era: "1960-1978", highlight: "L'architecte" },
   { name: "Raouf Ben Aziza", role: "Attaquant", stat: "3x Meilleur buteur", era: "1973-1982", highlight: "Meilleur joueur 1978" },

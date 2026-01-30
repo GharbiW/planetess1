@@ -39,6 +39,7 @@ import { Switch } from "@/components/ui/switch"
 import { BottomNav } from "@/components/bottom-nav"
 import { useLanguage } from "@/lib/language-context"
 import { LanguageSelector } from "@/components/language-selector"
+import { PremiumBurgerMenu } from "@/components/premium/burger-menu"
 import { staggerContainer, staggerItem, cardPress } from "@/lib/animations"
 
 // Main profile - Lotfi Baccouche
@@ -162,7 +163,7 @@ export default function ProfilePage() {
     <div className="min-h-screen bg-background pb-24">
       {/* Header with Settings */}
       <header className="absolute top-0 left-0 right-0 z-50 flex items-center justify-between p-4">
-        <div /> {/* Spacer */}
+        <PremiumBurgerMenu />
         <Sheet>
           <SheetTrigger asChild>
             <Button 

@@ -1,20 +1,13 @@
 "use client"
 
 import { useState } from "react"
-import Link from "next/link"
 import { useRouter } from "next/navigation"
-import { motion, AnimatePresence } from "framer-motion"
+import { motion } from "framer-motion"
 import {
   Menu,
-  X,
-  Home,
-  Radio,
-  Trophy,
-  Users,
   Gamepad2,
   Landmark,
   Car,
-  ShoppingBag,
   Bot,
   MapPin,
   User,
@@ -22,12 +15,16 @@ import {
   Dribbble,
   CircleDot,
   Target,
-  Calendar,
+  Music2,
+  Gavel,
+  HeartHandshake,
+  Handshake,
+  Trophy,
 } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet"
 import { useLanguage } from "@/lib/language-context"
-import { staggerContainer, staggerItem, slideRight } from "@/lib/animations"
+import { staggerContainer, staggerItem } from "@/lib/animations"
 
 type Sport = "football" | "handball" | "basketball" | "volleyball"
 
@@ -38,21 +35,17 @@ const sports = [
   { id: "volleyball" as Sport, icon: CircleDot, label: "Volleyball" },
 ]
 
-const quickAccess = [
-  { href: "/club?tab=matches", icon: Calendar, label: "Matchs", shortcut: true },
-]
-
 const tools = [
-  { href: "/home", icon: Home, labelKey: "home" },
-  { href: "/tv", icon: Radio, labelKey: "tv", hasLive: true },
   { href: "/club", icon: Trophy, labelKey: "club" },
-  { href: "/community", icon: Users, labelKey: "community" },
-  { href: "/game-room", icon: Gamepad2, labelKey: "gameRoom", badge: "NEW" },
-  { href: "/museum", icon: Landmark, labelKey: "museum" },
-  { href: "/go-stadium", icon: Car, labelKey: "goToStadium" },
-  { href: "/shop", icon: ShoppingBag, labelKey: "shop" },
-  { href: "/assistant", icon: Bot, labelKey: "assistant", badge: "AI" },
   { href: "/stadium", icon: MapPin, labelKey: "stadium" },
+  { href: "/go-stadium", icon: Car, labelKey: "goToStadium" },
+  { href: "/game-room", icon: Gamepad2, labelKey: "gameRoom" },
+  { href: "/auctions", icon: Gavel, label: "Enchères" },
+  { href: "/donations", icon: HeartHandshake, label: "Donations" },
+  { href: "/associations", icon: Handshake, label: "Associations" },
+  { href: "/virage", icon: Music2, label: "Virage" },
+  { href: "/museum", icon: Landmark, labelKey: "museum" },
+  { href: "/assistant", icon: Bot, labelKey: "assistant", badge: "AI" },
   { href: "/profile", icon: User, labelKey: "profile" },
 ]
 
@@ -69,14 +62,14 @@ export function PremiumBurgerMenu() {
   }
 
   return (
-    <Sheet open={open} onOpenChange={setOpen}>
+    <Sheet open={open} onOpenChange={setOpen} modal={false}>
       <SheetTrigger asChild>
         <Button
           size="icon"
           variant="ghost"
-          className="h-10 w-10 rounded-xl text-foreground/70 hover:text-foreground hover:bg-muted"
+          className="h-11 w-11 rounded-xl text-foreground hover:text-foreground hover:bg-[#C1070A]/10 border border-[#C1070A]/20 hover:border-[#C1070A]/40 transition-all"
         >
-          <Menu className="h-5 w-5" />
+          <Menu className="h-6 w-6 text-[#C1070A]" />
         </Button>
       </SheetTrigger>
       
@@ -122,35 +115,6 @@ export function PremiumBurgerMenu() {
             </div>
           </motion.div>
 
-          {/* Quick Access */}
-          <motion.div
-            initial="initial"
-            animate="animate"
-            variants={staggerContainer}
-          >
-            <p className="text-micro text-muted-foreground/70 uppercase tracking-wider mb-3">
-              Quick Access
-            </p>
-            <div className="space-y-2">
-              {quickAccess.map((item) => {
-                const Icon = item.icon
-                return (
-                  <motion.button
-                    key={item.href}
-                    variants={staggerItem}
-                    onClick={() => handleNavigation(`${item.href}&sport=${activeSport}`)}
-                    className="w-full flex items-center gap-3 px-4 py-3 rounded-xl bg-muted hover:bg-muted transition-colors text-left"
-                  >
-                    <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-[#C1070A]/20">
-                      <Icon className="h-5 w-5 text-[#C1070A]" />
-                    </div>
-                    <span className="text-body text-white">{item.label}</span>
-                  </motion.button>
-                )
-              })}
-            </div>
-          </motion.div>
-
           {/* Tools */}
           <motion.div
             initial="initial"
@@ -163,6 +127,7 @@ export function PremiumBurgerMenu() {
             <div className="grid grid-cols-3 gap-2">
               {tools.map((item) => {
                 const Icon = item.icon
+                const label = item.label || (t(item.labelKey) || item.labelKey)
                 const href = item.href.includes("club") 
                   ? `${item.href}?sport=${activeSport}` 
                   : item.href
@@ -176,12 +141,9 @@ export function PremiumBurgerMenu() {
                   >
                     <div className="relative">
                       <Icon className="h-5 w-5 text-foreground/70" />
-                      {item.hasLive && (
-                        <span className="absolute -top-0.5 -right-0.5 live-dot live-dot-sm" />
-                      )}
                     </div>
                     <span className="text-micro text-foreground/60 text-center">
-                      {t(item.labelKey) || item.labelKey}
+                      {label}
                     </span>
                     {item.badge && (
                       <span className="absolute top-1 right-1 px-1 py-0.5 rounded text-[8px] font-bold bg-[#C1070A] text-white">

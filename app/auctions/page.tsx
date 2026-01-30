@@ -23,112 +23,56 @@ import { BottomNav } from "@/components/bottom-nav"
 import { useLanguage } from "@/lib/language-context"
 import { staggerContainer, staggerItem, cardPress } from "@/lib/animations"
 
-// Vintage ESS t-shirts for auction
-const auctionItems = [
-  {
-    id: "1",
-    name: "Maillot ESS 2007 - Finale Champions League",
-    description: "Maillot historique porté lors de la victoire en Ligue des Champions CAF 2007. Pièce de collection rare.",
-    image: "https://i.postimg.cc/zvcw4dSG/1.png",
-    startingPrice: 150,
-    currentBid: 320,
-    minIncrement: 20,
-    bidCount: 12,
-    endTime: new Date(Date.now() + 2 * 60 * 60 * 1000), // 2 hours from now
-    condition: "Excellent",
-    size: "L",
-    year: "2007",
-    isHot: true,
-    bidHistory: [
-      { user: "Ahmed_ESS", amount: 320, time: "Il y a 5 min" },
-      { user: "NejmFan", amount: 300, time: "Il y a 12 min" },
-      { user: "SousseFan92", amount: 280, time: "Il y a 25 min" },
-      { user: "RedStar_TN", amount: 250, time: "Il y a 1h" },
-    ]
-  },
-  {
-    id: "2",
-    name: "Maillot ESS Rétro 1995",
-    description: "Maillot collector de la saison 1995. Design iconique avec le logo vintage.",
-    image: "https://i.postimg.cc/pXmJKHRD/2.png",
-    startingPrice: 100,
-    currentBid: 185,
-    minIncrement: 15,
-    bidCount: 8,
-    endTime: new Date(Date.now() + 5 * 60 * 60 * 1000), // 5 hours from now
-    condition: "Très bon",
-    size: "M",
-    year: "1995",
-    isHot: false,
-    bidHistory: [
-      { user: "VintageCollector", amount: 185, time: "Il y a 20 min" },
-      { user: "ESSLegend", amount: 170, time: "Il y a 45 min" },
-      { user: "TunisianFan", amount: 150, time: "Il y a 2h" },
-    ]
-  },
-  {
-    id: "3",
-    name: "Veste Anthem ESS 2015 - Edition Limitée",
-    description: "Veste anthem édition spéciale anniversaire. Numérotée 156/500.",
-    image: "https://i.postimg.cc/MKnm1SqV/3.png",
-    startingPrice: 200,
-    currentBid: 445,
-    minIncrement: 25,
-    bidCount: 15,
-    endTime: new Date(Date.now() + 45 * 60 * 1000), // 45 minutes from now
-    condition: "Neuf avec étiquettes",
-    size: "XL",
-    year: "2015",
-    isHot: true,
-    bidHistory: [
-      { user: "PremiumCollector", amount: 445, time: "Il y a 2 min" },
-      { user: "NejmForever", amount: 420, time: "Il y a 8 min" },
-      { user: "RedWhite_ESS", amount: 400, time: "Il y a 15 min" },
-      { user: "Sahel2000", amount: 375, time: "Il y a 30 min" },
-      { user: "ESSFamily", amount: 350, time: "Il y a 1h" },
-    ]
-  },
-  {
-    id: "4",
-    name: "Survêtement ESS 2010 - Staff Technique",
-    description: "Survêtement authentique du staff technique. Pièce rare non commercialisée.",
-    image: "https://i.postimg.cc/158rDQsG/4.png",
-    startingPrice: 180,
-    currentBid: 290,
-    minIncrement: 20,
-    bidCount: 9,
-    endTime: new Date(Date.now() + 8 * 60 * 60 * 1000), // 8 hours from now
-    condition: "Bon",
-    size: "L",
-    year: "2010",
-    isHot: false,
-    bidHistory: [
-      { user: "CoachFan", amount: 290, time: "Il y a 1h" },
-      { user: "ESSMuseum", amount: 270, time: "Il y a 2h" },
-      { user: "HistoireESS", amount: 240, time: "Il y a 4h" },
-    ]
-  },
-  {
-    id: "5",
-    name: "Polo ESS Centenaire 2025",
-    description: "Polo édition centenaire. Collector officiel avec certificat d'authenticité.",
-    image: "https://i.postimg.cc/wTncVGjt/5.png",
-    startingPrice: 80,
-    currentBid: 125,
-    minIncrement: 10,
-    bidCount: 6,
-    endTime: new Date(Date.now() + 24 * 60 * 60 * 1000), // 24 hours from now
-    condition: "Neuf",
-    size: "M",
-    year: "2025",
-    isHot: false,
-    bidHistory: [
-      { user: "Centenaire_Fan", amount: 125, time: "Il y a 3h" },
-      { user: "NejmPride", amount: 110, time: "Il y a 5h" },
-      { user: "ESS_Forever", amount: 95, time: "Il y a 8h" },
-    ]
-  },
+// T-shirt kits data from profile customization
+const kits = [
+  { id: "kit-1", name: "Centenary Edition", year: "2025", image: "https://i.ibb.co/gFB2xSM3/Kit.png", price: 200000, rarity: "legendary" },
+  { id: "kit-2", name: "Home Classic", year: "2024", image: "https://i.ibb.co/SXXKhmLb/Kit-2.png", price: 180000, rarity: "epic" },
+  { id: "kit-3", name: "Black Edition", year: "2023", image: "https://i.ibb.co/kVmnxbKk/Kit-3.png", price: 160000, rarity: "epic" },
+  { id: "kit-4", name: "LG White", year: "2015", image: "https://i.ibb.co/jvN2MNsW/Kit-4.png", price: 150000, rarity: "rare" },
+  { id: "kit-5", name: "LG Red Away", year: "2014", image: "https://i.ibb.co/dspfGgdm/Kit-5.png", price: 150000, rarity: "rare" },
+  { id: "kit-6", name: "Said Sponsor", year: "2012", image: "https://i.ibb.co/rR6XwYbj/Kit-6.png", price: 140000, rarity: "rare" },
+  { id: "kit-7", name: "Retro Orange", year: "2010", image: "https://i.ibb.co/NdxZV4GV/Kit-7.png", price: 130000, rarity: "common" },
+  { id: "kit-8", name: "Pôga Classic", year: "2008", image: "https://i.ibb.co/NgRXmjqf/Kit-8.png", price: 140000, rarity: "rare" },
 ]
+
+// Convert kits to auction items format
+const auctionItems = kits.map((kit, index) => {
+  // Convert price from coins to DNT (divide by 1000 for auction prices)
+  const basePrice = Math.floor(kit.price / 1000)
+  const startingPrice = Math.floor(basePrice * 0.6) // 60% of base price as starting
+  const currentBid = Math.floor(startingPrice * (1.3 + index * 0.1)) // Varying current bids
+  const minIncrement = Math.floor(startingPrice * 0.1) // 10% increment
+  
+  // Determine if hot based on rarity and index
+  const isHot = kit.rarity === "legendary" || kit.rarity === "epic" || index < 2
+  
+  // Generate bid history
+  const bidHistory = [
+    { user: index % 2 === 0 ? "Ahmed_ESS" : "NejmFan", amount: currentBid, time: "Il y a 5 min" },
+    { user: index % 2 === 0 ? "NejmFan" : "SousseFan92", amount: Math.floor(currentBid * 0.9), time: "Il y a 12 min" },
+    { user: "RedStar_TN", amount: Math.floor(currentBid * 0.8), time: "Il y a 25 min" },
+  ]
+  
+  // Vary end times
+  const hoursFromNow = [2, 5, 3, 8, 1.5, 6, 4, 12][index] || 5
+  
+  return {
+    id: kit.id,
+    name: kit.name,
+    description: `Maillot collector ${kit.name} édition ${kit.year}. ${kit.rarity === "legendary" ? "Pièce de collection rare et authentique." : kit.rarity === "epic" ? "Design iconique et exclusif." : "Maillot vintage en excellent état."}`,
+    image: kit.image,
+    startingPrice,
+    currentBid,
+    minIncrement,
+    bidCount: 3 + index * 2,
+    endTime: new Date(Date.now() + hoursFromNow * 60 * 60 * 1000),
+    condition: kit.rarity === "legendary" ? "Neuf avec étiquettes" : kit.rarity === "epic" ? "Excellent" : "Très bon",
+    size: ["M", "L", "XL", "L", "M", "XL", "L", "M"][index] || "L",
+    year: kit.year,
+    isHot,
+    bidHistory,
+  }
+})
 
 function formatTimeRemaining(endTime: Date): string {
   const now = new Date()
